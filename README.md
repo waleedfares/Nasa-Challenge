@@ -1,6 +1,9 @@
 # Listening Studio
 
-A local React practice site for the five Chapter 3 listening sets from the TOEFL iBT Official Guide, Pocket Edition. The site includes 60 questions, 35 bundled MP3 tracks, and transcripts and answer explanations in the results view. Progress is stored in the browser on the current device.
+A local React practice site based on the TOEFL iBT Official Guide, Pocket Edition. Progress is stored in the browser on the current device.
+
+- **Listening** includes five sets from Chapter 3, 60 questions, 35 MP3 tracks, transcripts, and answer explanations.
+- **Reading** includes six sets from Chapter 2, 108 questions, the original everyday-reading layouts, and answer explanations. The Reading library also has a downloadable PDF containing all six sets.
 
 ## Start on Windows
 

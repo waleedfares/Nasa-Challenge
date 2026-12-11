@@ -2,13 +2,14 @@ import React, { useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
   AudioLines, ArrowDown, ArrowLeft, ArrowRight, BookOpen, Check, ChevronRight,
-  CircleHelp, ClipboardList, Clock3, GraduationCap, Headphones, LayoutGrid,
+  CircleHelp, ClipboardList, Clock3, GraduationCap, Headphones,
   Megaphone, MessagesSquare, Pause, Play, RotateCcw, Volume2, VolumeX,
 } from 'lucide-react'
-import sets from './sets.json'
 import './style.css'
+import sets from './sets.json'
+import { alphabet, QuestionChoices } from './QuestionChoices.jsx'
+import { readingSets, ReadingLibrary, ReadingPractice } from './Reading.jsx'
 
-const alphabet = 'ABCD'
 const storageKey = 'listening-studio.progress.v1'
 const setStyles = ['lilac', 'green', 'peach', 'blue', 'pink']
 const setIcons = [MessagesSquare, Megaphone, AudioLines, BookOpen, GraduationCap]
@@ -19,7 +20,7 @@ const audioUrl = (number) => `${import.meta.env.BASE_URL}audio/track-${twoDigits
 const timeLabel = (seconds) => `${Math.floor(seconds / 60)}:${twoDigits(Math.floor(seconds % 60))}`
 const totalAudio = (set) => set.tracks.reduce((sum, track) => sum + track.seconds, 0)
 const scoreOf = (set, attempt) => questionsOf(set).filter((q) => attempt.answers[q.number] === q.answer).length
-const route = () => Number(window.location.hash.match(/^#set-([1-5])$/)?.[1]) || 0
+const route = () => window.location.hash
 
 function loadProgress() {
   try {
@@ -42,27 +43,36 @@ function Wave({ hero = false, fill = 0 }) {
   </div>
 }
 
-function Sidebar({ selected, progress, completed }) {
+function Sidebar({ selected, progress, completed, reading }) {
+  const activeSets = reading ? readingSets : sets
+  const setPath = reading ? '#reading-set-' : '#set-'
   return <aside className="sidebar">
     <a className="brand" href="#library">
       <span className="brand-icon"><AudioLines size={22} /></span>
       <span>Listening<span className="brand-second">Studio</span><small>TOEFL PRACTICE</small></span>
     </a>
+    <nav className="mobile-sections" aria-label="Practice sections">
+      <a href="#library" className={!reading ? 'active' : undefined}><Headphones size={15} /> Listening</a>
+      <a href="#reading" className={reading ? 'active' : undefined}><BookOpen size={15} /> Reading</a>
+    </nav>
     <nav aria-label="Practice navigation">
-      <a href="#library" className={`nav-link library-link ${!selected ? 'active' : ''}`} aria-current={!selected ? 'page' : undefined}>
-        <LayoutGrid size={17} /> Set library
+      <a href="#library" className={`nav-link library-link ${!reading ? 'active' : ''}`} aria-current={!reading && !selected ? 'page' : undefined}>
+        <Headphones size={17} /> Listening
+      </a>
+      <a href="#reading" className={`nav-link library-link ${reading ? 'active' : ''}`} aria-current={reading && !selected ? 'page' : undefined}>
+        <BookOpen size={17} /> Reading
       </a>
       <p className="nav-label">PRACTICE SETS</p>
-      {sets.map((set) => <a className={`nav-link ${selected === set.id ? 'active' : ''}`} aria-current={selected === set.id ? 'page' : undefined} key={set.id} href={`#set-${set.id}`}>
-        <span className={`nav-number ${setStyles[set.id - 1]}`}>{twoDigits(set.id)}</span>
+      {activeSets.map((set) => <a className={`nav-link ${selected === set.id ? 'active' : ''}`} aria-current={selected === set.id ? 'page' : undefined} key={set.id} href={`${setPath}${set.id}`}>
+        <span className={`nav-number ${setStyles[(set.id - 1) % setStyles.length]}`}>{twoDigits(set.id)}</span>
         <span>Practice Set {set.id}</span>
         {progress[set.id]?.submitted && <Check aria-label="Completed" className="nav-check" size={15} />}
       </a>)}
     </nav>
     <div className="sidebar-progress">
-      <div className="progress-heading"><span>Your progress</span><strong>{completed}/5</strong></div>
-      <progress aria-label="Completed practice sets" value={completed} max="5" />
-      <small>{completed === 5 ? 'All sets complete!' : 'Practice sets completed'}</small>
+      <div className="progress-heading"><span>Your progress</span><strong>{completed}/{activeSets.length}</strong></div>
+      <progress aria-label="Completed practice sets" value={completed} max={activeSets.length} />
+      <small>{completed === activeSets.length ? 'All sets complete!' : 'Practice sets completed'}</small>
     </div>
   </aside>
 }
@@ -193,15 +203,8 @@ function Quiz({ set, attempt, update }) {
         <section className="question-panel" aria-labelledby="question-heading">
           <p className="question-kicker">QUESTION {twoDigits(question.number)} <span>/ {questions.length}</span></p>
           <h2 id="question-heading" ref={questionTitle} tabIndex={-1}>{question.prompt}</h2>
-          <fieldset className="choices" aria-labelledby="question-heading">
-            {question.choices.map((choice, i) => {
-              const letter = alphabet[i]
-              return <label className="choice" key={`${question.number}-${letter}`}>
-                <input type="radio" name={`question-${question.number}`} checked={attempt.answers[question.number] === letter} onChange={() => update({ answers: { ...attempt.answers, [question.number]: letter } })} />
-                <span className="choice-letter">{letter}</span><span>{choice}</span><i className="radio-indicator" />
-              </label>
-            })}
-          </fieldset>
+          <QuestionChoices question={question} labelId="question-heading" answer={attempt.answers[question.number]}
+            onAnswer={(letter) => update({ answers: { ...attempt.answers, [question.number]: letter } })} />
           <div className="question-actions">
             <button className="button outline-button" disabled={index === 0} onClick={() => move(index - 1)}><ArrowLeft size={16} /> Previous</button>
             {isLast ? <button className="button primary-button" onClick={finish}>Submit set <Check size={17} /></button>
@@ -261,14 +264,13 @@ function Results({ set, attempt, restart }) {
 }
 
 function App() {
-  const [selected, setSelected] = useState(route)
+  const [hash, setHash] = useState(route)
   const [progress, setProgress] = useState(loadProgress)
 
   useEffect(() => {
     function updateRoute() {
-      const next = route()
-      setSelected(next)
-      if (location.hash !== '#practice-sets') window.scrollTo(0, 0)
+      setHash(route())
+      if (!['#practice-sets', '#reading-practice-sets'].includes(location.hash)) window.scrollTo(0, 0)
     }
     window.addEventListener('hashchange', updateRoute)
     return () => window.removeEventListener('hashchange', updateRoute)
@@ -278,30 +280,43 @@ function App() {
     try { window.localStorage.setItem(storageKey, JSON.stringify(progress)) } catch { /* Storage may be disabled. */ }
   }, [progress])
 
-  const set = sets.find((item) => item.id === selected)
-  const attempt = progress[selected] ?? emptyAttempt
-  const completed = sets.filter((item) => progress[item.id]?.submitted).length
-  const update = (patch) => setProgress((prev) => ({ ...prev, [selected]: { ...(prev[selected] ?? emptyAttempt), ...patch } }))
+  const reading = /^#reading(?:$|-)/.test(hash)
+  const activeSets = reading ? readingSets : sets
+  const selected = Number(hash.match(/^#(?:reading-)?set-(\d+)$/)?.[1]) || 0
+  const set = activeSets.find((item) => item.id === selected)
+  const attempts = reading ? progress.reading ?? {} : progress
+  const attempt = attempts[selected] ?? emptyAttempt
+  const completed = activeSets.filter((item) => attempts[item.id]?.submitted).length
+  const update = (patch) => setProgress((prev) => {
+    const current = reading ? prev.reading ?? {} : prev
+    const next = { ...current, [selected]: { ...(current[selected] ?? emptyAttempt), ...patch } }
+    return reading ? { ...prev, reading: next } : next
+  })
+  const libraryPath = reading ? '#reading' : '#library'
+  const sectionName = reading ? 'Reading' : 'Listening'
+  const SectionIcon = reading ? BookOpen : Headphones
+  function restart() {
+    if (window.confirm('Start this set over? This clears your previous answers for this set.')) {
+      window.scrollTo(0, 0)
+      update(emptyAttempt)
+    }
+  }
 
   return <div className="app-shell">
-    <Sidebar selected={selected} progress={progress} completed={completed} />
+    <Sidebar selected={selected} progress={attempts} completed={completed} reading={reading} />
     <div className="workspace">
       <header className="topbar">
-        <div className="breadcrumbs"><a href="#library" aria-label="Set library home"><Headphones size={17} /></a><span>Listening</span><ChevronRight size={14} /><span>{set ? `Practice Set ${set.id}` : 'Set library'}</span></div>
-        <span className="top-progress"><ClipboardList size={16} /> {completed} of 5 complete</span>
+        <div className="breadcrumbs"><a href={libraryPath} aria-label={`${sectionName} set library home`}><SectionIcon size={17} /></a><span>{sectionName}</span><ChevronRight size={14} /><span>{set ? `Practice Set ${set.id}` : 'Set library'}</span></div>
+        <span className="top-progress"><ClipboardList size={16} /> {completed} of {activeSets.length} complete</span>
       </header>
-      <main className="main" key={selected}>
+      <main className="main" key={`${sectionName}-${selected}`}>
         {set ? <>
-          <a className="back-link" href="#library"><ArrowLeft size={16} /> Set library</a>
-          <div className="practice-heading"><h1>Practice Set {set.id}</h1><p>7 audio tracks · 12 questions</p></div>
-          {attempt.submitted ? <Results set={set} attempt={attempt} restart={() => {
-            if (window.confirm('Start this set over? This clears your previous answers for this set.')) {
-              window.scrollTo(0, 0)
-              update(emptyAttempt)
-            }
-          }} /> : <Quiz set={set} attempt={attempt} update={update} />}
-        </> : <Library progress={progress} />}
-        <footer>Listening Studio <span>TOEFL iBT · Chapter 3 practice</span></footer>
+          <a className="back-link" href={libraryPath}><ArrowLeft size={16} /> Set library</a>
+          <div className="practice-heading"><h1>Practice Set {set.id}</h1><p>{reading ? '3 reading tasks · 18 questions' : '7 audio tracks · 12 questions'}</p></div>
+          {reading ? <ReadingPractice set={set} attempt={attempt} update={update} restart={restart} />
+            : attempt.submitted ? <Results set={set} attempt={attempt} restart={restart} /> : <Quiz set={set} attempt={attempt} update={update} />}
+        </> : reading ? <ReadingLibrary progress={attempts} /> : <Library progress={progress} />}
+        <footer>Listening Studio <span>TOEFL iBT · Chapter {reading ? 2 : 3} practice</span></footer>
       </main>
     </div>
   </div>

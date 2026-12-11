@@ -1,0 +1,1388 @@
+[
+  {
+    "id": 1,
+    "cloze": {
+      "topic": "Rainforest climate",
+      "parts": [
+        "Rainforests constitute a vital component of Earth’s biogeochemical systems, exerting significant influence over atmospheric regulation and thermal balance. They ",
+        {
+          "number": 1,
+          "prefix": "a",
+          "answer": "re"
+        },
+        "full ",
+        {
+          "number": 2,
+          "prefix": "o",
+          "answer": "f"
+        },
+        "tall ",
+        {
+          "number": 3,
+          "prefix": "tr",
+          "answer": "ees"
+        },
+        "and ",
+        {
+          "number": 4,
+          "prefix": "pla",
+          "answer": "nts"
+        },
+        "that ",
+        {
+          "number": 5,
+          "prefix": "u",
+          "answer": "se"
+        },
+        "sunlight ",
+        {
+          "number": 6,
+          "prefix": "t",
+          "answer": "o"
+        },
+        "make ",
+        {
+          "number": 7,
+          "prefix": "fo",
+          "answer": "od"
+        },
+        ". This ",
+        {
+          "number": 8,
+          "prefix": "pro",
+          "answer": "cess"
+        },
+        "also ",
+        {
+          "number": 9,
+          "prefix": "ta",
+          "answer": "kes"
+        },
+        "carbon dioxide ",
+        {
+          "number": 10,
+          "prefix": "o",
+          "answer": "ut"
+        },
+        "of the air, which helps to keep our planet cool. When trees are cut down, the amount of heat-trapping gases in the air can increase, making the planet warmer. The sustained conservation of rainforest biomes is crucial for ensuring climatic homeostasis on a planetary scale."
+      ],
+      "complete": "Rainforests constitute a vital component of Earth’s biogeochemical systems, exerting significant influence over atmospheric regulation and thermal balance. They are full of tall trees and plants that use sunlight to make food. This process also takes carbon dioxide out of the air, which helps to keep our planet cool. When trees are cut down, the amount of heat-trapping gases in the air can increase, making the planet warmer. The sustained conservation of rainforest biomes is crucial for ensuring climatic homeostasis on a planetary scale.",
+      "explanation": "The missing words in this paragraph are completed using both environmental context and sentence structure. Words like trees, plants, use, and food describe the biological activity taking place in rainforests. These choices are supported by the topic and the verbs that follow. Function words such as are, of, and to help establish relationships between ideas and maintain sentence flow. In the third sentence, process, takes, and out describe how rainforests contribute to climate regulation. These words fit naturally into the sentence and help explain the role of carbon absorption."
+    },
+    "daily": {
+      "type": "Advertisement",
+      "title": "Global Wellness Walk",
+      "text": "Join the Global Wellness Walk with\nCape Town University!\nTake a break from classes and join fellow students and others for an\nenergizing morning focused on health and community.\nEvent Details\n• Date: Saturday, April 12\n• Time: 8:30 A.M. - 12:00 P.M.\n• Location: Riverside Promenade, Cape Town, South Africa\nWhy You’ll Love It:\n• Guided Wellness Walk: Enjoy a scenic 5-kilometer stroll along the\nwaterfront—perfect for clearing your mind before exams.\n• Free Health Screenings: Quick checks for blood pressure, glucose,\nand vision by certified professionals.\n• Student-Friendly Workshops: Learn stress-busting techniques and\neasy ways to stay active on campus.\n• Fun Activities: Yoga for beginners, fitness games, and healthy snack\nstations.\n• Awesome Giveaways: The first 200 participants score a reusable water\nbottle and a wellness starter kit!\nHow to Register:\n• Sign up online at www.globalwellnesswalk.org or register on-site from\n7:30 A.M.\n• Free for all students!\nSupported by: The International Health Foundation and the Cape Town\nCity Council",
+      "table": null,
+      "note": null
+    },
+    "academic": {
+      "title": "Reflections Through Time",
+      "paragraphs": [
+        "Mirrors have fascinated humans for millennia, serving as practical tools and objects of mystery. The earliest mirrors, crafted from polished obsidian or metal, date back over 6,000 years. These early devices provided only dim, distorted reflections, but they were (begin highlight)prized(end highlight) for their rarity and symbolic power. In some ancient cultures, mirrors were believed to reveal hidden truths or act as portals to other worlds.",
+        "The invention of glass mirrors in the first century C.E. marked a turning point. By the Renaissance, Venetian artisans had perfected the technique of coating glass with a thin layer of metal, producing clear, bright reflections. This innovation made mirrors more accessible and transformed their role in society. [A] Mirrors became essential in art, allowing painters to study their own features for self-portraits. [B] They also played a part in scientific discovery, as telescopes and microscopes relied on reflective surfaces to reveal the unseen. [C] The spread of affordable mirrors changed daily life, influencing (begin highlight)fashion, architecture, and even ideas about selfhood(end highlight). [D]",
+        "Today, mirrors are everywhere—from vehicles and satellites to lasers and quantum experiments. Their evolution reflects advances in technology and shifts in how we see ourselves."
+      ]
+    },
+    "questions": [
+      {
+        "number": 11,
+        "prompt": "Which of the following is NOT part of the advertised experience?",
+        "choices": [
+          "A walk along the waterfront",
+          "Quick health checkups for common conditions",
+          "Interactive sessions on stress relief",
+          "Hands-on cooking demonstrations"
+        ],
+        "answer": "D",
+        "explanation": [
+          "This is a Negative Factual question. The question asks you to identify an activity that is not mentioned in the advertised experience. All of the bullet points in the “Why You’ll Love It” section are relevant. The event includes a scenic walk, free health screenings, and wellness workshops, but cooking demonstrations are not mentioned in the advertisement. Therefore, Choice D correctly identifies an activity that is NOT included in the advertised experience.",
+          "Choices A, B, and C, are incorrect because they merely paraphrase aspects of the first three bullet points respectively and thus are mentioned in the advertised experience."
+        ],
+        "extra": null
+      },
+      {
+        "number": 12,
+        "prompt": "In the sentence “Enjoy a scenic 5-kilometer stroll along the waterfront—perfect for clearing your mind before exams,” The word “scenic” in the advertisement is closest in meaning to",
+        "choices": [
+          "difficult",
+          "dangerous",
+          "expensive",
+          "beautiful"
+        ],
+        "answer": "D",
+        "explanation": [
+          "This is a Vocabulary question. The word “scenic” appears in the phrase describing the walk as “scenic,” which suggests it is visually appealing. The context of a wellness walk along the waterfront implies a pleasant and attractive environment. Choice D, “beautiful,” is the best match and therefore correct for this meaning.",
+          "Choices A, B, and C — “difficult,” “dangerous,” and “expensive” — are incorrect because they do not fit the context and would not make sense in describing a wellness walk."
+        ],
+        "extra": null
+      },
+      {
+        "number": 13,
+        "prompt": "In the sentence “The first 200 participants score a reusable water bottle and a wellness starter kit,” what does the word “participants” refer to?",
+        "choices": [
+          "The health professionals",
+          "The people who organize the event",
+          "The people who join the walk",
+          "The staff at the snack stations"
+        ],
+        "answer": "C",
+        "explanation": [
+          "This is a Reference question. The word “participants” refers to those who take part in the Global Wellness Walk. The sentence is part of the advertisement’s “Awesome Giveaways” bullet point, which states that the first 200 participants will receive a water bottle and wellness kit. Choice C is therefore correct.",
+          "Choices A, B, and D — health professionals, event organizers, and staff at snack stations — are incorrect because they are not the ones receiving the giveaway. Only those who join the walk are described as “participants.”"
+        ],
+        "extra": null
+      },
+      {
+        "number": 14,
+        "prompt": "The word (begin highlight)“prized”(end highlight) in the passage is closest in meaning to",
+        "choices": [
+          "valued",
+          "rare",
+          "broken",
+          "hidden"
+        ],
+        "answer": "A",
+        "explanation": [
+          "This is a Vocabulary question. The passage says that early mirrors were “prized for their rarity and symbolic power.” This suggests that they were highly appreciated or considered important. Choice A, “valued,” matches this meaning and is therefore correct.",
+          "Choice B is incorrect because rarity is one reason mirrors were prized, but “rare” is not what “prized” itself means.",
+          "Choice C is incorrect because “broken” contradicts the idea of being prized.",
+          "Choice D is incorrect because “hidden” is unrelated to the meaning of “prized.”"
+        ],
+        "extra": null
+      },
+      {
+        "number": 15,
+        "prompt": "What can be inferred about the impact of glass mirrors on society?",
+        "choices": [
+          "They made mirrors less important in daily life.",
+          "They led to new uses for mirrors in art and science.",
+          "They replaced all metal objects.",
+          "They were only used by royalty."
+        ],
+        "answer": "B",
+        "explanation": [
+          "This is an Inference question, which asks you to identify information that is implied but not directly stated. The passage describes how glass mirrors became clearer and more accessible, which allowed painters to use them for self-portraits and scientists to use them in telescopes and microscopes. These examples suggest that the invention of glass mirrors expanded their applications beyond decoration or symbolism. Therefore, the correct answer, choice B, is that they led to new uses in art and science.",
+          "Choice A is incorrect because the idea that glass mirrors made mirrors become less important contradicts the passage.",
+          "Choice C is incorrect because the idea that glass mirrors replaced all metal objects is not supported by the passage.",
+          "Choice D is incorrect because the idea that glass mirrors were only used by royalty is not supported by the passage."
+        ],
+        "extra": null
+      },
+      {
+        "number": 16,
+        "prompt": "According to the passage, what was one use of mirrors in scientific discovery?",
+        "choices": [
+          "To create jewelry",
+          "To build bridges",
+          "To improve telescopes and microscopes",
+          "To make coins"
+        ],
+        "answer": "C",
+        "explanation": [
+          "This is a Factual question, which asks about a detail explicitly stated in the passage. The second paragraph mentions that mirrors played a part in scientific discovery, specifically in telescopes and microscopes. These instruments rely on reflective surfaces to function, making Choice C the correct answer.",
+          "Choices A, B, and D — creating jewelry, building bridges, and making coins — are incorrect because they are not mentioned in the passage."
+        ],
+        "extra": null
+      },
+      {
+        "number": 17,
+        "prompt": "Why does the author mention (begin highlight)“fashion, architecture, and even ideas about selfhood”(end highlight)?",
+        "choices": [
+          "To explain how mirrors are made",
+          "To argue that mirrors are no longer important",
+          "To show that mirrors were only used by artists",
+          "To illustrate the broad influence of mirrors on society"
+        ],
+        "answer": "D",
+        "explanation": [
+          "This is a Rhetorical Purpose question, which asks why the author included specific information. The phrase “fashion, architecture, and even ideas about selfhood” appears in a sentence discussing how affordable mirrors changed daily life. These examples show the wide-ranging impact of mirrors beyond their practical uses. The correct answer, Choice D, is that the author is illustrating the broad influence of mirrors on society.",
+          "Choice A is incorrect because the information, as well as the sentence it is contained in, does not include any details about how mirrors were made.",
+          "Choice B is incorrect because the information and the sentence it is contained in suggest that mirrors have been very important in daily life.",
+          "Choice C is incorrect because the information and the sentence it is contained in make a point about mirrors in daily life, different from the point made earlier in the paragraph about mirrors and artists."
+        ],
+        "extra": null
+      },
+      {
+        "number": 18,
+        "prompt": "The letters [A], [B], [C], and [D] in the passage indicate where the following sentence could be added. Where would the following sentence best fit in paragraph 2?",
+        "choices": [
+          "Choice A",
+          "Choice B",
+          "Choice C",
+          "Choice D"
+        ],
+        "answer": "A",
+        "explanation": [
+          "This is an Insert Text question, which asks where a new sentence best fits in the passage. The sentence refers to a development that allowed clearer self-reflection. In the passage, sentence A discusses the invention of glass mirrors and how they produced clear, bright reflections. Inserting the sentence after A, choice A, makes logical sense because it elaborates on the impact of clearer mirrors. Choice A is therefore correct.",
+          "Choices B and C are incorrect because they follow sentences about specific uses of mirrors; they are each somewhat far removed from the personal clarity idea.",
+          "Choice D is incorrect because it follows a sentence about the broader societal effects of mirrors; these are later consequences, far removed from the personal clarity idea."
+        ],
+        "extra": "This development allowed people to see themselves with unprecedented clarity."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "cloze": {
+      "topic": "Mushrooms",
+      "parts": [
+        "Mushrooms are a diverse group of fungi that thrive in a wide range of natural and cultivated environments, such as wooded areas and landscaped gardens. They ",
+        {
+          "number": 1,
+          "prefix": "a",
+          "answer": "re"
+        },
+        "unique ",
+        {
+          "number": 2,
+          "prefix": "bec",
+          "answer": "ause"
+        },
+        "they ",
+        {
+          "number": 3,
+          "prefix": "d",
+          "answer": "o"
+        },
+        "not ",
+        {
+          "number": 4,
+          "prefix": "ma",
+          "answer": "ke"
+        },
+        "their ",
+        {
+          "number": 5,
+          "prefix": "fo",
+          "answer": "od"
+        },
+        "like ",
+        {
+          "number": 6,
+          "prefix": "pla",
+          "answer": "nts"
+        },
+        "do. ",
+        {
+          "number": 7,
+          "prefix": "Ins",
+          "answer": "tead"
+        },
+        ", mushrooms ",
+        {
+          "number": 8,
+          "prefix": "abs",
+          "answer": "orb"
+        },
+        "nutrients ",
+        {
+          "number": 9,
+          "prefix": "fr",
+          "answer": "om"
+        },
+        "the ",
+        {
+          "number": 10,
+          "prefix": "so",
+          "answer": "il"
+        },
+        "and dead plants. The most conspicuous anatomical feature of a mushroom is the cap, which constitutes its uppermost section. Beneath this structure are intricate, lamella-like ridges referred to as gills, where microscopic reproductive units are produced. These units enable the dissemination and ecological colonization of mushrooms across environments conducive to fungal growth."
+      ],
+      "complete": "Mushrooms are a diverse group of fungi that thrive in a wide range of natural and cultivated environments, such as wooded areas and landscaped gardens. They are unique because they do not make their food like plants do. Instead, mushrooms absorb nutrients from the soil and dead plants. The most conspicuous anatomical feature of a mushroom is the cap, which constitutes its uppermost section. Beneath this structure are intricate, lamella-like ridges referred to as gills, where microscopic reproductive units are produced. These units enable the dissemination and ecological colonization of mushrooms across environments conducive to fungal growth.",
+      "explanation": "The missing words are completed using biological context and sentence structure. Words like do, make, food, and plants highlight how mushrooms differ from plants in their method of obtaining nutrients. Function words such as are, because, and instead help establish contrast and explanation. Later, absorb, from, and soil describe the alternative process mushrooms use to gather nutrients, fitting smoothly into the sentence’s structure."
+    },
+    "daily": {
+      "type": "Course syllabus",
+      "title": "Springfield University course syllabus",
+      "text": "Springfield University—Course Syllabus Excerpt\nCourse Title: Introduction to Environmental Communication\nCourse Code: ENVC 110\nInstructor: Dr. Priya Nair\nSemester: Fall 2025\nMeeting Times: Tuesdays and Thursdays, 10:00-11:15 am\nLocation: Room 204, Science Hall\nCourse Overview\nThis course explores the principles and practices of communicating about\nenvironmental issues in diverse contexts. Students will analyze case studies,\ndevelop public-awareness materials, and engage in group projects to enhance\ntheir understanding of environmental messaging.\nWeekly Schedule (Excerpt)",
+      "table": [
+        [
+          "Week",
+          "Topic",
+          "Assignment Due"
+        ],
+        [
+          "1",
+          "Course Introduction and Syllabus Review",
+          "—"
+        ],
+        [
+          "2",
+          "Foundations of Environmental Communication",
+          "Reflection #1"
+        ],
+        [
+          "3",
+          "Media and Environmental Narratives",
+          "—"
+        ],
+        [
+          "4",
+          "Visual Communication Strategies",
+          "Group Project Topic"
+        ],
+        [
+          "5",
+          "Risk and Crisis Communication",
+          "Quiz #1"
+        ],
+        [
+          "6",
+          "Community Engagement",
+          "—"
+        ]
+      ],
+      "note": "Note: All assignments are due by 11:59 pm on the date listed in the course portal. For questions about accommodations or course materials, please contact Dr. Nair."
+    },
+    "academic": {
+      "title": "Early Cinema",
+      "paragraphs": [
+        "The cinema did not emerge as a form of mass consumption until its technology evolved from the initial “peepshow” format to the point where images were projected on a screen in a darkened theater. [A] In the peepshow format, a film was viewed through a small opening in a machine that was created for that purpose. [B] Thomas Edison’s peepshow device, the Kinetoscope, was introduced to the public in 1894. (begin highlight)It was designed for use in Kinetoscope parlors, or arcades, which contained only a few individual machines and permitted only one customer to view a short, 50-foot film at a time.(end highlight) [C] The first Kinetoscope parlors contained five machines. For the price of 25 cents (or 5 cents per machine), customers moved from machine to machine to watch five different films (or, in the case of famous prizefights, successive rounds of a single fight). [D] These Kinetoscope arcades were modeled on phonograph parlors, (begin highlight)which(end highlight) had proven successful for Edison several years earlier. In the phonograph parlors, customers listened to recordings through individual ear tubes, moving from one machine to the next to hear different recorded speeches or pieces of music. The Kinetoscope parlors functioned in a similar way."
+      ]
+    },
+    "questions": [
+      {
+        "number": 11,
+        "prompt": "The word “analyze” in the Course Overview is closest in meaning to",
+        "choices": [
+          "ignore",
+          "study carefully",
+          "copy",
+          "summarize briefly"
+        ],
+        "answer": "B",
+        "explanation": [
+          "This is a Vocabulary question. In the context of the Course Overview, students are expected to “analyze case studies,” which means they will examine them in detail to understand environmental messaging. “Study carefully,” Choice B, is correct because it best captures this meaning.",
+          "Choices A, C, and D — “ignore,” “copy,” and “summarize briefly” — are incorrect because they do not fit the context and would misrepresent the course’s academic expectations."
+        ],
+        "extra": null
+      },
+      {
+        "number": 12,
+        "prompt": "All of the following course topics have assignments associated with them EXCEPT",
+        "choices": [
+          "Foundations of Environmental Communication",
+          "Visual Communication Strategies",
+          "Risk and Crisis Communication",
+          "Community Engagement"
+        ],
+        "answer": "D",
+        "explanation": [
+          "This is a Negative Factual question, which asks you to identify something that is not mentioned in the syllabus. The syllabus indicates that assignments such as reflections, quizzes, and group projects are associated with particular topics. However, there is no mention of an assignment associated with the topic Community Engagement. The correct answer therefore is choice D, “Community Engagement.”",
+          "Choices A, B, and C are incorrect because each is explicitly listed with an assignment."
+        ],
+        "extra": null
+      },
+      {
+        "number": 13,
+        "prompt": "What can be inferred about the course?",
+        "choices": [
+          "It is taught online only.",
+          "It includes both individual and group assignments.",
+          "All assignments are due during class time.",
+          "Class sessions meet every day of the week."
+        ],
+        "answer": "B",
+        "explanation": [
+          "This is an Inference question. The syllabus mentions “Reflection #1” and “Group Project Topic,” indicating that students will complete both individual and group assignments. The correct answer, choice B, reflects this inference.",
+          "Choice A is incorrect because the class meets at a specific location.",
+          "Choice C is incorrect because assignments are due via the course portal — not during class time.",
+          "Choice D is incorrect because class sessions are held twice a week."
+        ],
+        "extra": null
+      },
+      {
+        "number": 14,
+        "prompt": "Which of the sentences below best expresses the essential information in the highlighted sentence? Incorrect choices change the meaning in important ways or leave out essential information.",
+        "choices": [
+          "The Kinetoscope was designed so that customers could watch films in their homes.",
+          "Kinetoscope parlors were large arcades where people could watch movies with friends.",
+          "Kinetoscope parlors allowed many customers to watch long films together on several machines.",
+          "The Kinetoscope was made for parlors that had a small number of machines, and each machine could show a short film to one person at a time."
+        ],
+        "answer": "D",
+        "explanation": [
+          "This is a Sentence Simplification question, which asks you to choose the option that best captures the essential meaning of the highlighted sentence. The original sentence explains that the Kinetoscope was designed for parlors with only a few machines, and each machine allowed one person to view a short film. Choice D accurately preserves both key ideas: the limited number of machines and the individual viewing experience. Choice D is therefore correct.",
+          "Choice A is incorrect in that it distorts the meaning by suggesting home use, which is not in the highlighted sentence.",
+          "Choice B is incorrect because it implies group viewing and therefore contradicts the highlighted sentence.",
+          "Choice C is incorrect because it suggests that many customers watched long films together, which is the opposite of “one person” and “short film.”"
+        ],
+        "extra": null
+      },
+      {
+        "number": 15,
+        "prompt": "According to the passage, how did customers experience films in Kinetoscope parlors?",
+        "choices": [
+          "By moving from one machine to another to view different short films",
+          "By attending group screenings in large, darkened theaters",
+          "By listening to recorded speeches through ear tubes",
+          "By watching several films at once on a large screen"
+        ],
+        "answer": "A",
+        "explanation": [
+          "This is a Factual question, which asks about a detail explicitly stated in the passage. The text explains that customers paid 25 cents to move from machine to machine, each showing a short film. This makes Choice A the correct answer.",
+          "Choice B is incorrect because it describes a later format of cinema, not the peepshow model.",
+          "Choice C is incorrect because it refers to phonograph parlors, not film viewing.",
+          "Choice D is incorrect because it misrepresents the technology, which did not involve large screens or simultaneous viewing."
+        ],
+        "extra": null
+      },
+      {
+        "number": 16,
+        "prompt": "What does the word (begin highlight)“which”(end highlight) refer to?",
+        "choices": [
+          "Kinetoscope arcades",
+          "Edison",
+          "Phonograph parlors",
+          "Several years earlier"
+        ],
+        "answer": "C",
+        "explanation": [
+          "This is a Reference question, which asks you to identify what a pronoun or relative pronoun refers to. In this sentence, “which had proven successful for Edison” refers to “phonograph parlors,” the last noun before the relative clause. The sentence explains that Kinetoscope arcades were modeled after phonograph parlors, which had already been successful. Choice C is therefore correct.",
+          "Choices A, B, and D are incorrect because they refer to broader or unrelated elements in the sentence."
+        ],
+        "extra": null
+      },
+      {
+        "number": 17,
+        "prompt": "Why does the author compare Kinetoscope parlors to phonograph parlors in the passage?",
+        "choices": [
+          "To highlight the differences between viewing films and listening to music",
+          "To show that the concept of individual entertainment machines was not new",
+          "To emphasize the popularity of Kinetoscope parlors over phonograph parlors",
+          "To explain why Edison invented the Kinetoscope"
+        ],
+        "answer": "B",
+        "explanation": [
+          "This is a Rhetorical Purpose question, which asks why the author included a specific comparison. The passage explains that Kinetoscope parlors were modeled on phonograph parlors, where customers listened to recordings individually. This comparison highlights that the idea of using machines for solo entertainment was already familiar to audiences. The correct answer, choice B, reflects this purpose.",
+          "Choice A is incorrect because the passage does not emphasize differences between viewing films and listening to music.",
+          "Choice C is incorrect because the passage does not emphasize popularity.",
+          "Choice D is incorrect because the passage does not emphasize Edison’s motivation for invention."
+        ],
+        "extra": null
+      },
+      {
+        "number": 18,
+        "prompt": "The letters [A], [B], [C], and [D] in the passage indicate where the following sentence could be added. Where would the following sentence best fit in the paragraph?",
+        "choices": [
+          "Choice A",
+          "Choice B",
+          "Choice C",
+          "Choice D"
+        ],
+        "answer": "C",
+        "explanation": [
+          "This is an Insert Text question, which asks where a new sentence best fits in the passage. The sentence summarizes the nature of the Kinetoscope experience — brief and solitary. Choice C follows a sentence describing how customers moved from machine to machine to watch short films individually. Inserting the sentence here logically connects the description of the viewing format with its social implications. Choice C is therefore correct.",
+          "Choice A is incorrect because details about the brief, solitary nature of the Kinetoscope experience do not follow logically from a sentence about the emergence of cinema as an art form.",
+          "Choice B is incorrect because details about the viewing experience in “these parlors” do not follow logically from a sentence that does not mention parlors.",
+          "Choice D is incorrect because the preceding sentence emphasizes the number of films that could be watched, not the brief, solitary experience of Kinetoscope viewing."
+        ],
+        "extra": "As a result, film viewing in these parlors was a brief, solitary activity rather than a shared experience."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "cloze": {
+      "topic": "The night sky",
+      "parts": [
+        "The night sky has fascinated humans for centuries, leading to numerous discoveries about our universe. Stars, ",
+        {
+          "number": 1,
+          "prefix": "plan",
+          "answer": "ets"
+        },
+        ", and ",
+        {
+          "number": 2,
+          "prefix": "gala",
+          "answer": "xies"
+        },
+        "are ",
+        {
+          "number": 3,
+          "prefix": "obse",
+          "answer": "rved"
+        },
+        "using ",
+        {
+          "number": 4,
+          "prefix": "teles",
+          "answer": "copes"
+        },
+        ", which ",
+        {
+          "number": 5,
+          "prefix": "mag",
+          "answer": "nify"
+        },
+        "distant ",
+        {
+          "number": 6,
+          "prefix": "obj",
+          "answer": "ects"
+        },
+        ". Many ",
+        {
+          "number": 7,
+          "prefix": "astro",
+          "answer": "nomers"
+        },
+        "study ",
+        {
+          "number": 8,
+          "prefix": "st",
+          "answer": "ar"
+        },
+        "formations ",
+        {
+          "number": 9,
+          "prefix": "t",
+          "answer": "o"
+        },
+        "learn ",
+        {
+          "number": 10,
+          "prefix": "ab",
+          "answer": "out"
+        },
+        "the origins of the universe. By analyzing the light emitted from stars, scientists can determine their composition and age. This exploration helps us understand the complex nature of cosmic development and our place within it."
+      ],
+      "complete": "The night sky has fascinated humans for centuries, leading to numerous discoveries about our universe. Stars, planets, and galaxies are observed using telescopes, which magnify distant objects. Many astronomers study star formations to learn about the origins of the universe. By analyzing the light emitted from stars, scientists can determine their composition and age. This exploration helps us understand the complex nature of cosmic development and our place within it.",
+      "explanation": "The missing words are completed using astronomical context and sentence structure. Words like planets, galaxies, and objects describe the celestial bodies being studied. These choices are guided by the topic and the descriptive flow. Terms such as observed, telescopes, and magnify explain how these bodies are examined, while astronomers, star, to, and about describe who conducts the research and what they aim to learn. These words fit naturally into the sentence and help maintain clarity and progression."
+    },
+    "daily": {
+      "type": "Email",
+      "title": "Community Urban Beekeeping Initiative",
+      "text": "To:\nProfessor Anne Rivera\nFrom:\nJordan Lee\nDate:\nMarch 1\nSubject:\nInvitation\nGreetings from a former student!\nI am reaching out on behalf of the Green City Sustainability Council, where\nI am an intern this semester, to invite you to participate in our new\nCommunity Urban Beekeeping Initiative, launching this spring. The\nprogram aims to support local biodiversity by establishing rooftop beehives\nacross several city buildings, while also providing relevant educational\nworkshops.\nAs a participant, you would receive hands-on training from certified\napiarists, all necessary equipment, and ongoing support throughout the\nseason. The initiative will culminate in a community honey-harvest event in\nSeptember, where participants can share their experiences and celebrate\ntheir contributions to urban ecology.\nIf you are interested in joining or would like more information, please reply\nto this email by March 15. Thank you for considering this opportunity to\nmake a positive impact on our city’s environment.\nBest regards,\nJordan Lee\nCommunity Engagement Intern",
+      "table": null,
+      "note": null
+    },
+    "academic": {
+      "title": "Impact of Railroad Transportation in the United States",
+      "paragraphs": [
+        "Both the steamboat and the railroad system with its steam-powered trains revolutionized transport in the United States in the nineteenth century. Entire regions that would hardly have been touched, especially in the West, were opened up to settlement and exploitation.",
+        "[A] In a geographic sense, the impact of the steamboat and railroad was simply (begin highlight)immense(end highlight). [B] Some historians have argued further that they were the key to the rapid economic growth experienced by the United States in the middle decades of the century. [C] The railroad, especially, not only lowered transport costs but caused a surge in the output of the iron, coal, and engineering sectors. [D] Thus, it was a driving force in economic development.",
+        "The impact on local economies could be huge. Many towns began as division points where trains changed their crews and steam locomotives were resupplied with water. Others became industrial centers because the railroad linked them to materials and markets. Farmers who would otherwise have been limited to a local market were able to specialize in crops best suited to their soil and climate. (begin highlight)On the other hand, those towns and regions without access by rail to coal suffered competitively in the age of steam.(end highlight)"
+      ]
+    },
+    "questions": [
+      {
+        "number": 11,
+        "prompt": "According to the email, which of the following is offered to participants in the initiative?",
+        "choices": [
+          "A small stipend for time spent maintaining the hives",
+          "All necessary equipment for beekeeping",
+          "Free transportation to workshop locations",
+          "A city-issued beekeeping certification"
+        ],
+        "answer": "B",
+        "explanation": [
+          "This is a Factual question, which asks you to identify a detail explicitly stated in the email. The second paragraph of the email states that participants will receive “hands-on training from certified apiarists, all necessary equipment, and ongoing support.” This confirms that equipment is provided. Choice B is therefore correct.",
+          "Choices A, C, and D are incorrect because they are not mentioned in the email: There is no reference to a stipend, transportation, or a city-issued certification."
+        ],
+        "extra": null
+      },
+      {
+        "number": 12,
+        "prompt": "Why does the author mention a community honey-harvest event in September?",
+        "choices": [
+          "To provide a motivating example of the program’s activities",
+          "To sell tickets for a public festival that funds the program",
+          "To indicate when training for new participants will begin",
+          "To explain where rooftop hives will be installed"
+        ],
+        "answer": "A",
+        "explanation": [
+          "This is a Rhetorical Purpose question, which asks why the author included a specific detail. The mention of the honey harvest event comes after describing the training and support participants will receive. It serves to highlight a celebratory and rewarding conclusion to the program, likely intended to motivate potential participants. Choice A is therefore correct.",
+          "Choices B, C, and D are incorrect because the email does not mention ticket sales, training start dates, or hive installation locations in connection with the harvest event."
+        ],
+        "extra": null
+      },
+      {
+        "number": 13,
+        "prompt": "In the sentence “Thank you for considering this opportunity to make a positive impact on our city’s environment,” the phrase “this opportunity” refers to",
+        "choices": [
+          "attending the community honey harvest event in September",
+          "donating to the Green City Sustainability Council",
+          "joining the Community Urban Beekeeping Initiative as a participant",
+          "visiting rooftop sites to observe the hives as a guest"
+        ],
+        "answer": "C",
+        "explanation": [
+          "This is a Reference question, which asks you to identify what a phrase refers to in context. The sentence appears at the end of the email, following a description of the initiative and an invitation to participate. The phrase “this opportunity” clearly refers to the chance to join the beekeeping initiative. Choice C is therefore correct.",
+          "Choices A, B, and D are incorrect because they refer to specific events or actions that are part of the program (e.g., the harvest event, choice A) or unrelated (e.g., donating, choice B: or visiting as a guest, choice D)."
+        ],
+        "extra": null
+      },
+      {
+        "number": 14,
+        "prompt": "The word (begin highlight)“immense”(end highlight) in the passage is closest in meaning to",
+        "choices": [
+          "limited",
+          "enormous",
+          "gradual",
+          "temporary"
+        ],
+        "answer": "B",
+        "explanation": [
+          "This is a Vocabulary question. The word “immense” appears in the sentence: “In a geographic sense, the impact of the steamboat and railroad was simply immense.” The context suggests that the impact was very large or significant. “Enormous” is the best synonym in this context. Choice B is therefore correct.",
+          "Choices A, C, and D — “limited,” “gradual,” and “temporary” — do not match the meaning or tone of the sentence and would contradict the idea of a major transformation."
+        ],
+        "extra": null
+      },
+      {
+        "number": 15,
+        "prompt": "All of the following are mentioned in the passage as contributions of the railroad to economic development EXCEPT",
+        "choices": [
+          "establishing national banking regulations",
+          "lowering transport costs",
+          "increasing output in iron, coal, and engineering",
+          "serving as a driving force in overall development"
+        ],
+        "answer": "A",
+        "explanation": [
+          "This is a Negative Factual question, which asks you to identify the one item that is not mentioned in the passage. The passage discusses how railroads lowered transport costs, increased output in iron, coal, and engineering, and served as a driving force in economic development. However, there is no mention of banking regulations. The correct answer is choice A, “establishing national banking regulations.”",
+          "Choices B and C are incorrect because they are explicitly supported by the third sentence in the second paragraph.",
+          "Choice D is incorrect because it is explicitly supported by the final sentence in the second paragraph."
+        ],
+        "extra": null
+      },
+      {
+        "number": 16,
+        "prompt": "Identify the sentence in paragraph 2 that explains how the railroad affected related industries.",
+        "choices": [
+          "Sentence A",
+          "Sentence B",
+          "Sentence C",
+          "Sentence D"
+        ],
+        "answer": "C",
+        "explanation": [
+          "This is a Select the Sentence question, which asks you to identify the sentence that describes the railroad’s impact on related industries. Sentence C states: “The railroad, especially, not only lowered transport costs but caused a surge in the output of the iron, coal, and engineering sectors.” This sentence directly explains how the railroad influenced other industries. Choice C is therefore correct.",
+          "Choice A is incorrect because it focuses only on broad economic impact.",
+          "Choice B is incorrect because it also only focuses on broad economic impact.",
+          "Choice D is incorrect because it makes a broad historical interpretation and does not mention specific industries."
+        ],
+        "extra": null
+      },
+      {
+        "number": 17,
+        "prompt": "What can be inferred about agricultural markets before the spread of the railroad?",
+        "choices": [
+          "Access to coal had no effect on agriculture.",
+          "Farmers commonly shipped crops nationwide using canals.",
+          "Most towns were industrial centers even before rail connections.",
+          "Farmers often produced a variety of crops for local needs rather than specializing."
+        ],
+        "answer": "D",
+        "explanation": [
+          "This is an Inference question, which asks you to identify information that is implied but not directly stated. The passage says that railroads allowed farmers to specialize in crops best suited to their soil and climate, which implies that before rail access, farmers were limited to growing a variety of crops for local consumption. The correct answer, choice D, reflects this inference.",
+          "Choice A is incorrect because it contradicts the final sentence of the passage.",
+          "Choice B is incorrect because the passage never mentions canals at all.",
+          "Choice C is incorrect because it contradicts the point made in the third sentence of the final paragraph."
+        ],
+        "extra": null
+      },
+      {
+        "number": 18,
+        "prompt": "Which of the following sentences best expresses the essential information in the highlighted sentence? Incorrect choices change the meaning in important ways or leave out essential information.",
+        "choices": [
+          "Areas with rail links to coal were the only places that prospered during the steam era.",
+          "Coal access determined where railroads were built in the nineteenth century.",
+          "In the steam era, places lacking rail connections to coal faced obstacles to success.",
+          "Farming towns suffered more than industrial towns regardless of coal access."
+        ],
+        "answer": "C",
+        "explanation": [
+          "This is a Sentence Simplification question, which asks you to choose the option that best captures the essential meaning of the highlighted sentence: “On the other hand, those towns and regions without access by rail to coal suffered competitively in the age of steam.” The correct answer, choice C, preserves the key ideas: lack of rail access to coal and resulting economic disadvantage.",
+          "Choice A is incorrect because it distorts the meaning by exaggerating the claim.",
+          "Choice B is incorrect because it misrepresents the cause and effect.",
+          "Choice D is incorrect because it introduces a comparison not supported by the passage."
+        ],
+        "extra": null
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "cloze": {
+      "topic": "Fossils",
+      "parts": [
+        "Fossils are the preserved remains of ancient organisms that provide a window into Earth’s distant past. They ",
+        {
+          "number": 1,
+          "prefix": "a",
+          "answer": "re"
+        },
+        "typically ",
+        {
+          "number": 2,
+          "prefix": "fo",
+          "answer": "und"
+        },
+        "in sedimentary rocks ",
+        {
+          "number": 3,
+          "prefix": "a",
+          "answer": "nd"
+        },
+        "can ",
+        {
+          "number": 4,
+          "prefix": "inc",
+          "answer": "lude"
+        },
+        "bones, ",
+        {
+          "number": 5,
+          "prefix": "she",
+          "answer": "lls"
+        },
+        ", or ",
+        {
+          "number": 6,
+          "prefix": "impr",
+          "answer": "ints"
+        },
+        ". By ",
+        {
+          "number": 7,
+          "prefix": "stud",
+          "answer": "ying"
+        },
+        "fossils, ",
+        {
+          "number": 8,
+          "prefix": "scien",
+          "answer": "tists"
+        },
+        "can ",
+        {
+          "number": 9,
+          "prefix": "recon",
+          "answer": "struct"
+        },
+        "the ",
+        {
+          "number": 10,
+          "prefix": "appea",
+          "answer": "rance"
+        },
+        "and behavior of extinct species. Fossil records reveal the gradual changes that have occurred over millions of years, illustrating the process of evolution. This evidence helps us comprehend how life on Earth has transformed over time."
+      ],
+      "complete": "Fossils are the preserved remains of ancient organisms that provide a window into Earth’s distant past. They are typically found in sedimentary rocks and can include bones, shells, or imprints. By studying fossils, scientists can reconstruct the appearance and behavior of extinct species. Fossil records reveal the gradual changes that have occurred over millions of years, illustrating the process of evolution. This evidence helps us comprehend how life on Earth has transformed over time.",
+      "explanation": "The missing words are completed using scientific context and sentence structure. Words like found, sedimentary, shells, and imprints describe where fossils are located and what they consist of. These choices are supported by the topic and the descriptive detail. Function words such as are, and, and include help organize the sentence and list examples. Later, studying, scientists, and reconstruct describe the process of fossil analysis and its role in understanding extinct species."
+    },
+    "daily": {
+      "type": "Instructions",
+      "title": "Digital photo contest instructions",
+      "text": "Follow these steps to successfully submit your entry for the\nWillmet University Arts Festival's annual digital photo contest:\n1. Prepare Your Photo\n• Choose one original digital photograph that you have taken yourself.\n• Make sure your photo is in JPEG or PNG format and does not exceed\n10 MB in size.\n• Rename Your File: Save your photo using the following format:\nLastName_FirstName_Title.jpg\n2. Complete the Entry Form\n• Visit www.willmetuniversityartsfestival.org/photocontest.\n• Fill out the online entry form.\n• Upload Your Photo: Click the \"Upload\" button on the entry form.\n• Select your renamed photo file and wait for the upload\nconfirmation message.\n3. Submit Your Entry\n• Review your information for accuracy.\n• Select \"Submit\" to complete your entry. You will receive a\nconfirmation email within 24 hours.\nImportant Notes\n• Only one entry per person is allowed.\n• All submissions must be received by 11:59 p.m. on May 15.",
+      "table": null,
+      "note": null
+    },
+    "academic": {
+      "title": "Water and Ocean Life",
+      "paragraphs": [
+        "The physical and chemical properties of water, unsurprisingly, determine much about life in the ocean. (begin highlight)Water is dense (high mass per unit of volume), about 840 times as dense as air—roughly as dense as most life forms, as they are primarily made of water.(end highlight) This means that marine organisms fight no battle with gravity and possess none of the structures that we need on land to combat it. In the ocean, there are no tree trunks. The closest analogy would be the stipes (stalks) of the large seaweeds known as kelp, allowing kelp to form “forests.” But these stipes do not hold the kelp up— they just hold it in place. At low tide, the kelp collapses.",
+        "[A] Likewise, marine animals can have flexible skeletons or no skeleton at all. [B] This makes it much easier to become large. [C] The major problem with the density of the ocean comes in the depths, where the weight of all that seawater bears down, creating (begin highlight)enormous pressures.(end highlight) [D] Related to density is viscosity—or, basically, thickness due to internal friction. It is about 60 times easier to move through air than water."
+      ]
+    },
+    "questions": [
+      {
+        "number": 11,
+        "prompt": "In Step 1, the word “exceed” is closest in meaning to",
+        "choices": [
+          "replace",
+          "depend on",
+          "be more than",
+          "be equal to"
+        ],
+        "answer": "C",
+        "explanation": [
+          "This is a Vocabulary question. The instructions state that the photo “must not exceed 10 MB in size.” In this context, “exceed” means to go beyond a limit. “Be more than.” Choice C is therefore correct.",
+          "Choices A, B, and D — “replace,” “depend on,” and “be equal to” — are incorrect because they do not fit the meaning in this context and are not synonymous with exceed."
+        ],
+        "extra": null
+      },
+      {
+        "number": 12,
+        "prompt": "In the sentence “You will receive a confirmation email within 24 hours,” what does the word “You” refer to?",
+        "choices": [
+          "The festival staff",
+          "The contest judges",
+          "The website administrators",
+          "The person submitting an entry"
+        ],
+        "answer": "D",
+        "explanation": [
+          "This is a Reference question. The sentence appears in the final step of the submission process. The instructions are directed at the person submitting a photo, so “You” refers to that individual. Choice D is therefore correct.",
+          "Choices A, B, and C — “The festival staff,” “The contest judges,” and “the website administrators” — are not the intended audience of the instructions and are therefore incorrect."
+        ],
+        "extra": null
+      },
+      {
+        "number": 13,
+        "prompt": "Which of the following is most strongly suggested by the instructions?",
+        "choices": [
+          "Entries must be printed and mailed to the festival office.",
+          "The contest accepts submissions primarily through an online process.",
+          "Only professional photographers may participate.",
+          "A title is optional for each submission."
+        ],
+        "answer": "B",
+        "explanation": [
+          "This is an Inference question. The instructions detail steps for uploading a photo, completing an online form, and receiving email confirmation. These steps suggest that the contest is conducted online. Choice B is therefore correct.",
+          "Choice A is incorrect because there is no mention of mailing entries.",
+          "Choice C is incorrect because there is no indication that the contest is restricted to professionals.",
+          "Choice D is incorrect because contest participants are explicitly instructed to title their submissions."
+        ],
+        "extra": null
+      },
+      {
+        "number": 14,
+        "prompt": "Which of the following sentences best expresses the essential information in the highlighted sentence? Incorrect choices change the meaning in important ways or leave out essential information.",
+        "choices": [
+          "Water is less dense than air, which is why most living things float easily.",
+          "Water and air have about the same density, but most life forms are much denser than water.",
+          "Water is much denser than air and has a similar density to most living things because they are mostly made of water.",
+          "Water is about 840 times denser than air, but most life forms are made mostly of air."
+        ],
+        "answer": "C",
+        "explanation": [
+          "This is a Sentence Simplification question. The highlighted sentence explains that water is about 840 times denser than air and that most life forms are similarly dense because they are made mostly of water. The correct answer, choice C, preserves both key ideas: the comparison between water and air and the similarity between water and living organisms.",
+          "Choice A is incorrect because it contradicts the highlighted sentence in stating that water is less dense than air.",
+          "Choice B is incorrect because it also contradicts the highlighted sentence in stating that water and air have about the same density.",
+          "Choice D is incorrect because it falsely claims that life forms are made mostly of air and leaves out important information from the highlighted sentence."
+        ],
+        "extra": null
+      },
+      {
+        "number": 15,
+        "prompt": "According to the passage, what is one reason marine animals do not need the same supportive structures as land animals?",
+        "choices": [
+          "Marine animals are much smaller than land animals.",
+          "Water reduces the effects of gravity on marine animals’ bodies.",
+          "The thicker skin of marine animals provides sufficient support.",
+          "Animals that live in the water have more bones."
+        ],
+        "answer": "B",
+        "explanation": [
+          "This is a Factual question. The passage explains that water is much denser than air and that marine organisms are primarily made of water. Because of this, they do not struggle against gravity the way land animals do. As a result, they do not need rigid support structures like tree trunks or heavy skeletons. Choice B is correct because it reflects this idea.",
+          "Choice A is incorrect because it contradicts the point made in the second sentence of the second paragraph about the size of marine animals.",
+          "Choice C is incorrect because the passage does not discuss or mention the skin of marine animals.",
+          "Choice D is incorrect because although the passage mentions that marine animals can have flexible skeletons or no skeletons, there is no explicit mention of the number of bones."
+        ],
+        "extra": null
+      },
+      {
+        "number": 16,
+        "prompt": "Which of the following statements is NOT true about kelp and supportive structures?",
+        "choices": [
+          "Kelp can form “forests.”",
+          "Kelp collapses at low tide.",
+          "Kelp is held in place by stipes.",
+          "Kelp stipes hold the kelp upright at all times."
+        ],
+        "answer": "D",
+        "explanation": [
+          "This is a Negative Factual question, which asks you to identify the statement that is not true according to the passage. The passage states that kelp stipes hold the kelp in place but do not keep it upright. In fact, it says that kelp collapses at low tide. Therefore, the correct answer is that kelp stipes hold the kelp upright at all times, which contradicts the passage. Choice D is therefore correct.",
+          "Choice A is incorrect because the passage indicates that kelp can form forests.",
+          "Choice B is incorrect because the passage indicates that kelp collapses at low tide.",
+          "Choice C is incorrect because the passage indicates that stipes hold kelp in place, a subtle but crucial difference from holding kelp upright at all times."
+        ],
+        "extra": null
+      },
+      {
+        "number": 17,
+        "prompt": "Identify the sentence in paragraph 2 that explains why it is easier for many marine animals to become large.",
+        "choices": [
+          "Sentence A",
+          "Sentence B",
+          "Sentence C",
+          "Sentence D"
+        ],
+        "answer": "A",
+        "explanation": [
+          "This is a Select the Sentence question. Sentence A states: “Likewise, marine animals can have flexible skeletons or no skeleton at all.” This explains why it is easier for marine animals to grow large — because they do not need rigid support structures. The lack of skeletal constraints allows for greater size. Choice A is therefore correct.",
+          "Choice B is incorrect because although it states that marine animals can become large, it does not explain why.",
+          "Choice C is incorrect because the point it makes about pressure is not directly related to why marine animals can become large.",
+          "Choice D is incorrect because the point it makes about viscosity is not directly related to why marine animals can become large."
+        ],
+        "extra": null
+      },
+      {
+        "number": 18,
+        "prompt": "Why does the author mention the (begin highlight)“enormous pressures”(end highlight) found at great ocean depths?",
+        "choices": [
+          "To argue that marine life rarely inhabits deep water",
+          "To contrast the advantages of buoyancy with a major challenge of ocean living",
+          "To introduce chemical properties of seawater that affect salinity",
+          "To explain why kelp forms “forests” near the surface"
+        ],
+        "answer": "B",
+        "explanation": [
+          "This is a Rhetorical Purpose question. The passage first discusses how water’s density helps marine animals avoid the need for support structures. Then it contrasts this advantage with a challenge: the enormous pressure in deep water. The author uses this contrast to show that while water supports large size and buoyancy, it also presents difficulties at great depths. Choice B is therefore correct.",
+          "Choice A is incorrect because the passage does not claim that marine lifeforms avoid deep water.",
+          "Choice C is incorrect because the passage does not discuss the chemical properties of seawater and how these affect salinity.",
+          "Choice D is incorrect because the discussion of kelp makes a separate, distinct point made earlier in the passage."
+        ],
+        "extra": null
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "cloze": {
+      "topic": "Consciousness",
+      "parts": [
+        "The concept of consciousness is central to philosophical debates about the nature of the mind. Consciousness ",
+        {
+          "number": 1,
+          "prefix": "ref",
+          "answer": "ers"
+        },
+        "to ",
+        {
+          "number": 2,
+          "prefix": "t",
+          "answer": "he"
+        },
+        "awareness ",
+        {
+          "number": 3,
+          "prefix": "o",
+          "answer": "f"
+        },
+        "one’s ",
+        {
+          "number": 4,
+          "prefix": "thou",
+          "answer": "ghts"
+        },
+        ", sensations, ",
+        {
+          "number": 5,
+          "prefix": "a",
+          "answer": "nd"
+        },
+        "surroundings. ",
+        {
+          "number": 6,
+          "prefix": "Philos",
+          "answer": "ophers"
+        },
+        "have ",
+        {
+          "number": 7,
+          "prefix": "lo",
+          "answer": "ng"
+        },
+        "questioned ",
+        {
+          "number": 8,
+          "prefix": "whe",
+          "answer": "ther"
+        },
+        "consciousness ",
+        {
+          "number": 9,
+          "prefix": "c",
+          "answer": "an"
+        },
+        "be ",
+        {
+          "number": 10,
+          "prefix": "fu",
+          "answer": "lly"
+        },
+        "explained by physical processes or if it transcends material explanations. Some argue that consciousness is an emergent property of complex neural networks, while others suggest it may involve nonphysical dimensions. This ongoing inquiry continues to challenge our understanding of human cognition."
+      ],
+      "complete": "The concept of consciousness is central to philosophical debates about the nature of the mind. Consciousness refers to the awareness of one’s thoughts, sensations, and surroundings. Philosophers have long questioned whether consciousness can be fully explained by physical processes or if it transcends material explanations. Some argue that consciousness is an emergent property of complex neural networks, while others suggest it may involve nonphysical dimensions. This ongoing inquiry continues to challenge our understanding of human cognition.",
+      "explanation": "The missing words are completed using both philosophical context and sentence structure. Words like refers and thoughts help define the concept of consciousness and its components. These choices are guided by the topic and the descriptive flow of ideas. Function words such as the, of, and and support sentence cohesion and clarify relationships between ideas. Philosophers, long, and whether introduce the debate and its duration, while can and fully reflect the central question of whether consciousness can be explained through physical means."
+    },
+    "daily": {
+      "type": "Social media post",
+      "title": "Jeremy Hudson’s campus piano post",
+      "text": "Jeremy Hudson\nSomething magical is happening on campus!\nHave you seen the new public pianos popping up in the\nparks and plazas around campus? Yesterday, I stumbled\nupon one at Willow Square and ended up listening to an\nimpromptu jazz session with fellow students and staff\nmembers.\nIt's all part of the \"Play Me, I'm Yours\" project going on\naround town, inviting anyone—no matter your skill\nlevel—to sit down and share a song. How fun it is to see\nthe project on campus!\nThe best part? Local artists, including students here at\nthe university, have decorated each piano, using paints\nto make each one a unique piece of art. I even met a\nretired professor who played a lullaby she wrote for her\ngrandchildren. If you're looking for a little inspiration or\njust a break between classes, stop by and play a tune!\nTag your piano moments with #CityPlaysTogether.",
+      "table": null,
+      "note": null
+    },
+    "academic": {
+      "title": "Frederick Taylor and United States Industry",
+      "paragraphs": [
+        "By the twentieth century, making workers more “cost-efficient” had become the single most important management goal in large-scale industries. Everywhere in industrial America, managers were drafting work rules and designing tasks with an eye to increasing worker output. The leading supporter of productivity was Frederick Winslow Taylor, (begin highlight)whose(end highlight) time-and-motion studies revolutionized the industrial workplace and whose writings had unquestionable authority among industrial engineers and factory managers. Taylor was obsessed with order and efficiency.",
+        "[A] In the iron and steel factories that Taylor visited during the 1870s and 1880s, he saw only disorder and inefficiency on shop floors where skilled workers controlled the rhythms and division of labor. [B] Taylor believed that scientific study could break down the industrial process into its simplest parts, which, once understood, would allow managers to increase production and lower costs by reducing unnecessary motion and workers. [C] In his most famous demonstration, Taylor designed fifteen kinds of ore shovels, each for a specific task and each to be used in a specific way. [D] He was able to show that 140 men could do the work of 600. (begin highlight)The company thereupon fired the “excess” shovelers, cutting its ore-shoveling costs by half.(end highlight) It also gave the remaining shovelers a raise in salary."
+      ]
+    },
+    "questions": [
+      {
+        "number": 11,
+        "prompt": "According to the post, what is part of the piano project?",
+        "choices": [
+          "Free music lessons are taught every weekday evening.",
+          "Artists have painted the pianos to make each one stand out.",
+          "A contest is being held to choose the town’s best pianist.",
+          "There is a requirement to register before playing."
+        ],
+        "answer": "B",
+        "explanation": [
+          "This is a Factual question, which asks you to identify a detail explicitly stated in the post. The second paragraph mentions that “local artists, including students here at the university, have decorated each piano, using paints to make each one a unique piece of art.” This confirms that artists have contributed to the project by painting the pianos. Choice B is therefore correct.",
+          "Choice A is incorrect because music lessons are not mentioned in the post.",
+          "Choice C is incorrect because the post does not mention any contest.",
+          "Choice D is incorrect because the post does not mention a registration requirement."
+        ],
+        "extra": null
+      },
+      {
+        "number": 12,
+        "prompt": "In the sentence “Yesterday, I stumbled upon one at Willow Square and ended up listening to an impromptu jazz session with fellow students and staff members,” the word “impromptu” in the post is closest in meaning to",
+        "choices": [
+          "scheduled",
+          "private",
+          "spontaneous",
+          "competitive"
+        ],
+        "answer": "C",
+        "explanation": [
+          "This is a Vocabulary question. The word “impromptu” appears in the sentence describing a jazz session that happened unexpectedly at Willow Square. The context suggests that the music was unplanned and informal. “Spontaneous,” Choice C, is therefore correct.",
+          "Choices A, B, and D — “scheduled,” “private,” and “competitive” — are incorrect because they do not fit the context and would misrepresent the nature of the event; they are also not synonymous with “impromptu”."
+        ],
+        "extra": null
+      },
+      {
+        "number": 13,
+        "prompt": "Why does the author mention meeting “a retired professor who played a lullaby she wrote for her grandchildren”?",
+        "choices": [
+          "To compare the project with professional concert halls",
+          "To argue that only trained musicians should use the pianos",
+          "To advertise a music workshop at Willow Square",
+          "To demonstrate that the project creates personal, community-building moments"
+        ],
+        "answer": "D",
+        "explanation": [
+          "This is a Rhetorical Purpose question, which asks why the author included a specific detail. The mention of the retired professor and her lullaby illustrates how the piano project encourages meaningful interactions and emotional connections. The correct answer, choice D, reflects this purpose.",
+          "Choice A is incorrect because the post does not compare the project to music performed in concert halls.",
+          "Choice B is incorrect because the post emphasizes that there is no restriction on participation in the project.",
+          "Choice C is incorrect because the project described in the post is not a formal music workshop."
+        ],
+        "extra": null
+      },
+      {
+        "number": 14,
+        "prompt": "What is this passage mainly about?",
+        "choices": [
+          "How Taylor’s scientific approach reshaped the United States industrial productivity and labor practices",
+          "The history of iron and steel manufacturing in the United States during the late nineteenth century",
+          "Reasons managers restricted skilled workers’ autonomy to improve quality",
+          "The evolution of ore-shoveling tools in heavy industry"
+        ],
+        "answer": "A",
+        "explanation": [
+          "This is a Factual question that asks about the main idea of the passage. The passage focuses on Frederick Winslow Taylor’s time-and-motion studies and how they influenced industrial management, particularly in increasing productivity and reducing labor costs. It describes Taylor’s observations, his scientific methods, and their impact on factory operations. The correct answer, choice A, summarizes this central theme.",
+          "Choice B is incorrect because it neglects to mention the innovations of Frederick Winslow Taylor and thus misrepresents the focus of the passage.",
+          "Choice C is incorrect because while the passage mentions that skilled workers originally controlled the rhythms of labor, it does not explore the reasons managers restricted workers’ autonomy or focus on improving quality. The idea is too narrow and not supported by the text.",
+          "Choice D is incorrect because it merely focuses on one example in the passage, not the overall point of the passage."
+        ],
+        "extra": null
+      },
+      {
+        "number": 15,
+        "prompt": "What can be inferred about managers in large-scale United States industries by the early twentieth century?",
+        "choices": [
+          "They focused primarily on improving worker morale rather than production metrics.",
+          "They prioritized standardizing tasks to raise output and reduce costs.",
+          "They allowed skilled workers to set their own pace to maximize quality.",
+          "They opposed analytical studies of work because such studies slowed production."
+        ],
+        "answer": "B",
+        "explanation": [
+          "This is an Inference question, which asks you to identify information implied but not directly stated. The passage explains that managers were designing tasks to increase worker output and reduce inefficiency, aligning with Taylor’s principles. This suggests that standardization and cost- efficiency were key priorities. Choice B is therefore correct.",
+          "Choice A is incorrect because the passage never mentions morale or worker satisfaction.",
+          "Choice C is incorrect because the passage indicates the opposite; Taylor’s system restricted worker autonomy by the early twentieth century.",
+          "Choice D is incorrect because the passage indicates that managers embraced Taylor’s time- and-motion studies."
+        ],
+        "extra": null
+      },
+      {
+        "number": 16,
+        "prompt": "The word (begin highlight)“whose”(end highlight) refers to",
+        "choices": [
+          "factory managers",
+          "industrial engineers",
+          "the industrial workplace",
+          "Frederick Winslow Taylor"
+        ],
+        "answer": "D",
+        "explanation": [
+          "This is a Reference question, which asks you to identify what the word “whose” refers to. The sentence begins by naming Taylor as the leading supporter of productivity, and the clause “whose time-and-motion studies…” provides more information about him. Therefore, “whose” refers to Frederick Winslow Taylor, and therefore choice D is correct.",
+          "Choices A, B, and C are incorrect because they are mentioned later in the sentence and are not the subject being described."
+        ],
+        "extra": null
+      },
+      {
+        "number": 17,
+        "prompt": "Which of the following sentences best expresses the essential information in the highlighted sentence? Incorrect choices change the meaning in important ways or leave out essential information.",
+        "choices": [
+          "The company reduced its workforce and expenses by dismissing workers who were no longer needed.",
+          "The company fired all of its shovelers and stopped ore-shoveling operations.",
+          "The company hired more shovelers to increase productivity and lower costs.",
+          "The company gave raises to all shovelers after firing the excess workers."
+        ],
+        "answer": "A",
+        "explanation": [
+          "This is a Sentence Simplification question, which asks you to choose the option that best captures the essential meaning of the highlighted sentence: “The company thereupon fired the ‘excess’ shovelers, cutting its ore-shoveling costs by half.” The correct answer, choice A, preserves both key ideas: the dismissal of excess workers and the resulting cost reduction.",
+          "Choice B is incorrect because it distorts the meaning in stating that all shovelers were fired.",
+          "Choice C is incorrect because it also distorts the meaning by reversing the action.",
+          "Choice D is incorrect because it summarizes a different sentence — the one that follows the highlighted sentence."
+        ],
+        "extra": null
+      },
+      {
+        "number": 18,
+        "prompt": "The letters [A], [B], [C], and [D] in the passage indicate where the following sentence could be added. Where would the following sentence best fit in paragraph 2?",
+        "choices": [
+          "Choice A",
+          "Choice B",
+          "Choice C",
+          "Choice D"
+        ],
+        "answer": "B",
+        "explanation": [
+          "This is an Insert Text question, which asks where a new sentence best fits in the passage. The sentence expresses Taylor’s belief that skilled workers should not control production decisions. Choice B is correct because it follows a sentence describing Taylor’s belief in scientific study to improve efficiency, making it the most logical place to insert a sentence that elaborates on his critique of traditional labor practices.",
+          "Choice A is wrong because the sentence that follows focuses on what Taylor saw, not why he objected to what he saw.",
+          "Choices C and D are incorrect because the sentences that follow are about the shovel experiment and results — too far into the example for the inserted sentence to fit without breaking the flow."
+        ],
+        "extra": "In his view, leaving key production decisions to craftsmen invited waste and inconsistency."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "cloze": {
+      "topic": "Industrialization",
+      "parts": [
+        "Industrialization marked a significant turning point in modern history, leading to profound social and economic changes. As ",
+        {
+          "number": 1,
+          "prefix": "fact",
+          "answer": "ories"
+        },
+        "emerged, ",
+        {
+          "number": 2,
+          "prefix": "cit",
+          "answer": "ies"
+        },
+        "expanded ",
+        {
+          "number": 3,
+          "prefix": "rap",
+          "answer": "idly"
+        },
+        ", drawing ",
+        {
+          "number": 4,
+          "prefix": "peo",
+          "answer": "ple"
+        },
+        "from ",
+        {
+          "number": 5,
+          "prefix": "ru",
+          "answer": "ral"
+        },
+        "areas. ",
+        {
+          "number": 6,
+          "prefix": "Th",
+          "answer": "is"
+        },
+        "urban ",
+        {
+          "number": 7,
+          "prefix": "migr",
+          "answer": "ation"
+        },
+        "brought ",
+        {
+          "number": 8,
+          "prefix": "n",
+          "answer": "ew"
+        },
+        "challenges, ",
+        {
+          "number": 9,
+          "prefix": "incl",
+          "answer": "uding"
+        },
+        "overcrowded ",
+        {
+          "number": 10,
+          "prefix": "liv",
+          "answer": "ing"
+        },
+        "conditions and environmental pollution. The industrial era also sparked technological innovations that transformed transportation and communication. Despite these advances, the period prompted critical debates over workers’ rights and the ethical implications of industrial growth."
+      ],
+      "complete": "Industrialization marked a significant turning point in modern history, leading to profound social and economic changes. As factories emerged, cities expanded rapidly, drawing people from rural areas. This urban migration brought new challenges, including overcrowded living conditions and environmental pollution. The industrial era also sparked technological innovations that transformed transportation and communication. Despite these advances, the period prompted critical debates over workers’ rights and the ethical implications of industrial growth.",
+      "explanation": "The missing words in this paragraph are completed using a mix of contextual meaning and grammatical structure. Words like factories, cities, rapidly, and people reflect the historical setting and describe the pace and direction of change. Rural contrasts with urban expansion and helps clarify the source of migration. This and migration work together to refer back to the movement described earlier, maintaining cohesion across sentences. Toward the end, new, including, and living introduce the consequences of industrial growth, supported by the sentence’s structure and the buildup of ideas."
+    },
+    "daily": {
+      "type": "Review",
+      "title": "Night at the Table",
+      "text": "Review: Night at the Table\nLooking for an unforgettable evening on campus? Once a\nmonth, Night at the Table turns dining into theater inside the\nuniversity's historic main dining hall. This innovative\ndinner-theater, developed and staffed by students from the\ndrama department, invites guests to become part of an\nunfolding story. Costumed hosts guide visitors into a candlelit\nhall, where each table serves as a stage.\nThe evening unfolds over a five-course meal, each dish tied to\na different act. Actors move among the tables, delivering lines\nand engaging guests, who are drawn into the plot. The menu\ncomplements the drama, with each course introduced by a\ntheatrical monologue.\nGuests enjoy a suspenseful \"hidden clue\" game between\ncourses and a climactic scene that transforms the entire dining\nroom into a dramatic setting. The cast's improvisations\nenhance the interactions, ensuring a memorable evening for\nall. Proceeds from ticket sales help support new productions\nin our acclaimed drama program.",
+      "table": null,
+      "note": null
+    },
+    "academic": {
+      "title": "The Distribution of Plants and Animals",
+      "paragraphs": [
+        "There is a much greater similarity between the flowering-plant floras of different continents—South America, Africa, Asia, and Australia—than between the mammalian faunas (animals) of these regions. Only in the comparison between Africa and Asia do the plant and animal (begin highlight)figures,(end highlight) in terms of diversity and presence, reach a comparable level. Three factors seem to have caused these differences. [A] First, the families of flowering plants evolved and dispersed earlier than the families of mammals. [B] Secondly, there has been more extinction and replacement during the history of mammals than during that of flowering plants. [C] Finally, of course, not all floral similarities were merely the result of early dispersal across insignificant barriers rather than a later colonization across wider gaps. [D] The extent of the spread of flowering plants across the Pacific shows clearly that they can cross even quite wide stretches of ocean, especially where intermediate island stepping stones were available.",
+        "For all these reasons, it is not surprising that the floras of the different continents show more similarities to one another than do their mammalian faunas. (begin highlight)This contrast between plant and animal distributions underscores the importance of evolutionary timing and dispersal mechanisms in shaping global biodiversity patterns.(end highlight)"
+      ]
+    },
+    "questions": [
+      {
+        "number": 11,
+        "prompt": "In the sentence “This innovative dinner-theater, developed and staffed by students from the drama department, invites guests to become part of an unfolding story.” what does the word “This” refer to?",
+        "choices": [
+          "The university campus",
+          "The candlelit hall where guests are seated",
+          "Night at the Table",
+          "The “hidden clue” game"
+        ],
+        "answer": "C",
+        "explanation": [
+          "This is a Reference question, which asks you to identify what a pronoun refers to in context. The sentence appears at the beginning of the review, immediately after the name of the dinner theater experience, “Night at the Table.” The phrase “This innovative dinner theater” clearly refers to the named experience, with the demonstrative adjective “This,” in particular, pointing to the entire event. Choice C is therefore correct.",
+          "Choice A is incorrect because it refers to the broader location of the dinner theater experience, not the dinner theater itself.",
+          "Choice B is incorrect because it refers to the specific location of the dinner theater experience, not the dinner theater itself.",
+          "Choice D is incorrect because it refers to a specific activity within the dinner theater, not the entire event itself."
+        ],
+        "extra": null
+      },
+      {
+        "number": 12,
+        "prompt": "What is implied about the menu at Night at the Table?",
+        "choices": [
+          "It is an integral element of the show’s storytelling.",
+          "It is limited to three courses chosen à la carte.",
+          "It changes every night based on guest suggestions.",
+          "It is served before any performance begins."
+        ],
+        "answer": "A",
+        "explanation": [
+          "This is an Inference question, which asks you to identify information that is implied but not directly stated. The review explains that each course is inspired by a different act in the story, with actors saying their lines as they move among the tables. This suggests that the menu is not just food — it is part of the performance. The correct answer, choice A, reflects this integration.",
+          "Choice B is incorrect because it contradicts information in the passage; the menu is five courses, not three.",
+          "Choice C is incorrect because the passage does not indicate that the menu changes every night based on guest input.",
+          "Choice D is incorrect because it contradicts information in the passage; the menu items are served during the performance."
+        ],
+        "extra": null
+      },
+      {
+        "number": 13,
+        "prompt": "Why does the reviewer mention a “hidden clue” game between courses?",
+        "choices": [
+          "To argue that the meal service is unusually slow",
+          "To warn readers that audience participation is mandatory",
+          "To compare this venue’s games to those at other theaters",
+          "To provide an example of the interactive elements that engage guests"
+        ],
+        "answer": "D",
+        "explanation": [
+          "This is a Rhetorical Purpose question, which asks why the author included a specific detail. The “hidden clue” game is described as one of the highlights of the evening, occurring between courses and contributing to the immersive experience. It exemplifies how guests are actively involved in the unfolding drama. The correct answer, choice D, reflects this purpose.",
+          "Choice A is incorrect because the passage does not criticize the pacing of the meal; the game is presented as a feature, not a complaint.",
+          "Choice B is wrong because there is no tone of warning in the passage, and nothing suggests that participation is required.",
+          "Choice C is wrong because the passage does not mention other theaters or make comparisons."
+        ],
+        "extra": null
+      },
+      {
+        "number": 14,
+        "prompt": "What is this passage mainly about?",
+        "choices": [
+          "Why flowering plants show greater cross-continental similarity than mammals",
+          "Why mammals evolved differently on separate continents",
+          "How island chains facilitate plant dispersal across oceans",
+          "How extinction events have eliminated mammals more often than plants"
+        ],
+        "answer": "A",
+        "explanation": [
+          "This is a Factual question that asks about the main idea of the passage. The passage compares the global distribution of flowering plants and mammals and explains why plants tend to be more similar across continents. It presents three reasons for this pattern: earlier evolution and dispersal of plants, lower extinction rates, and the ability of plants to cross oceans. The correct answer, choice A, summarizes this central theme.",
+          "Choice B is wrong because it is too narrow; the passage mentions mammals only to contrast with plants, not to explain their evolution in detail.",
+          "Choice C is wrong because it is too specific; it provides one example, not the overall point; the passage mentions island chains and ocean crossings as an illustration of one factor.",
+          "Choice D is also wrong because it is too specific; the passage mentions extinction and replacement in mammals as one of three factors, but the main idea is broader."
+        ],
+        "extra": null
+      },
+      {
+        "number": 15,
+        "prompt": "Which continent is NOT listed among those being compared for flowering-plant floras?",
+        "choices": [
+          "South America",
+          "Africa",
+          "Australia",
+          "Europe"
+        ],
+        "answer": "D",
+        "explanation": [
+          "This is a Negative Factual question. The first sentence of the passage lists South America, Africa, Asia, and Australia as the continents being compared. Europe is not mentioned. Therefore, the correct answer is Europe, choice D.",
+          "Choices, A, B, and C — ”South America,” Africa,” and “Australia” — are incorrect because they are all explicitly named in the passage."
+        ],
+        "extra": null
+      },
+      {
+        "number": 16,
+        "prompt": "The word (begin highlight)“figures”(end highlight) in the passage is closest in meaning to",
+        "choices": [
+          "people",
+          "shapes",
+          "numbers",
+          "illustrations"
+        ],
+        "answer": "C",
+        "explanation": [
+          "This is a Vocabulary question. The sentence says that “Only in the comparison between Africa and Asia do the plant and animal figures, in terms of diversity and presence, reach a comparable level.” In this context, “figures” refers to statistical data or quantities being compared — specifically, the number of plant and animal families. “Numbers,” choice C, is therefore correct because it is best synonym.",
+          "Choices A, B, and D — “people,” “shapes,” and “illustrations” — are incorrect because they do not fit the context and are therefore not contextually synonymous with figures."
+        ],
+        "extra": null
+      },
+      {
+        "number": 17,
+        "prompt": "Identify the sentence in paragraph 1 that provides evidence that floral similarities can result from long-distance dispersal.",
+        "choices": [
+          "Sentence A",
+          "Sentence B",
+          "Sentence C",
+          "Sentence D"
+        ],
+        "answer": "D",
+        "explanation": [
+          "This is a Select the Sentence question. Sentence C introduces the idea that some floral similarities may be the result of flowering plants moving across wide areas into new regions. Sentence D then provides the specific evidence: “The extent of the spread of flowering plants across the Pacific shows clearly that they can cross even quite wide stretches of ocean, especially where intermediate island stepping stones were available.” Since sentence D provides direct evidence that floral similarities can result from long-distance dispersal, choice D correct.",
+          "Choice A is incorrect because the sentence talks about early evolution and dispersal, not long- distance dispersal.",
+          "Choice B is incorrect because it focuses on extinction and replacement in mammals.",
+          "Choice C is incorrect because it introduces the idea that similarities are not only from early dispersal, but it does not give concrete evidence of long-distance dispersal."
+        ],
+        "extra": null
+      },
+      {
+        "number": 18,
+        "prompt": "Which of the following sentences best expresses the essential information in the highlighted sentence? Incorrect choices change the meaning in important ways or leave out essential information.",
+        "choices": [
+          "Differences in plant and animal distributions show that biodiversity is shaped by many factors.",
+          "The way plants and animals are distributed highlights how the timing of evolution and the ways species spread affect biodiversity worldwide.",
+          "Plant and animal distributions are similar because they evolved at the same time and spread in the same way.",
+          "Global biodiversity patterns are determined only by the extinction of animal species."
+        ],
+        "answer": "B",
+        "explanation": [
+          "This is a Sentence Simplification question. Choice B is correct because it preserves both key ideas: (1) the contrast in distribution patterns and (2) the role of evolutionary timing and dispersal in shaping biodiversity.",
+          "Choice A is incorrect because it oversimplifies the highlighted sentence by not mentioning timing and dispersal.",
+          "Choice C is incorrect because it contradicts the main point of the highlighted sentence: the contrast between plant and animal distributions.",
+          "Choice D is incorrect because it focuses only on extinction, ignoring timing and dispersal, thus misrepresenting the highlighted sentence."
+        ],
+        "extra": null
+      }
+    ]
+  }
+]
