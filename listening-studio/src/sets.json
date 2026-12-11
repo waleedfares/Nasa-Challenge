@@ -1,0 +1,1441 @@
+[
+  {
+    "id": 1,
+    "tracks": [
+      {
+        "number": 1,
+        "type": "Quick response",
+        "seconds": 4,
+        "transcript": [
+          "Man: Why did you skip our pottery class after talking about it all week?"
+        ],
+        "questions": [
+          {
+            "number": 1,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "Did you see the group photo they posted?",
+              "Oh, are you busy all week?",
+              "I got stuck at work late and just couldn’t make it in time.",
+              "After a long time."
+            ],
+            "answer": "C",
+            "explanation": [
+              "The speaker is asking for a reason why the listener did not attend the pottery class despite previously expressing interest. The correct response is choice C: “I got stuck at work late and just couldn’t make it in time.” This response is appropriate because it directly answers the question with a clear and socially relevant explanation. It acknowledges the speaker’s curiosity and provides a plausible reason for missing the class.",
+              "Choice A, “Did you see the group photo they posted?”, shifts the topic and doesn’t address the question.",
+              "Choice B, “Oh, are you busy all week?”, doesn’t explain the listener’s own absence.",
+              "Choice D, “After a long time,” is vague and doesn’t clearly communicate why the listener did not attend the class."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "type": "Quick response",
+        "seconds": 7,
+        "transcript": [
+          "Woman: I watched that documentary our professor recommended, and I’m not sure what to make of it."
+        ],
+        "questions": [
+          {
+            "number": 2,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "Excuse me, do you know if they offer evening sessions?",
+              "Did you find the ending as confusing as I did?",
+              "The theater sometimes shows documentaries in the afternoon.",
+              "I heard the director likes to travel by train."
+            ],
+            "answer": "B",
+            "explanation": [
+              "The speaker is expressing uncertainty or confusion after watching a documentary. The correct response is choice B: “Did you find the ending as confusing as I did?” This reply is appropriate because it acknowledges the speaker’s experience and engages with the topic by referencing a specific part of the documentary — the ending. It shows empathy and shared experience, making it a natural follow-up in conversation.",
+              "Choice A, “Excuse me, do you know if they offer evening sessions?”, is unrelated and shifts the topic.",
+              "Choice C, “The theater sometimes shows documentaries in the afternoon,” is factual but does not respond to the speaker’s statement.",
+              "Choice D, “I heard the director likes to travel by train,” introduces irrelevant information."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "type": "Quick response",
+        "seconds": 7,
+        "transcript": [
+          "Man: When I tried to catch the early train into town, I ended up waiting on the platform for an hour."
+        ],
+        "questions": [
+          {
+            "number": 3,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "I always check the live updates before I leave the dormitory.",
+              "I ran into my roommate on the train.",
+              "My cousin prefers to drive to work.",
+              "There’s a new café near the train station."
+            ],
+            "answer": "A",
+            "explanation": [
+              "The speaker is sharing a frustrating experience with train delays. The correct response is choice A: “I always check the live updates before I leave the dormitory.” This response is appropriate because it acknowledges the speaker’s experience and offers a practical tip based on shared understanding. It’s conversational and socially relevant, showing empathy and providing a solution.",
+              "Choice B, “I ran into my roommate on the train,” is general and does not directly respond to the speaker’s specific situation.",
+              "Choice C, “My cousin prefers to drive to work,” is unrelated and shifts the topic.",
+              "Choice D, “There’s a new café near the train station,” introduces a new subject that does not address the issue of waiting."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "type": "Quick response",
+        "seconds": 7,
+        "transcript": [
+          "Woman: How do you decide what to order at the campus café when the menu has a hundred different choices?"
+        ],
+        "questions": [
+          {
+            "number": 4,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "I go to the café for lunch.",
+              "What time does the café open on Sundays?",
+              "Let’s ask the server for a dessert menu.",
+              "Maybe we should ask the staff for some recommendations."
+            ],
+            "answer": "D",
+            "explanation": [
+              "The speaker is expressing indecision and a sense of feeling overwhelmed when faced with too many menu options. The correct response is choice D: “Maybe we should ask the staff for some recommendations.” This reply is appropriate because it offers a helpful and socially relevant suggestion in response to the speaker’s question. It is conversational and fits the context of dining out, showing consideration and engagement.",
+              "Choice A, “I go to the café for lunch,” is loosely related but does not answer the question directly.",
+              "Choice B, “What time does the café open on Sundays?”, is unrelated.",
+              "Choice C, “Let’s ask the server for a dessert menu,” shifts the topic and does not address the challenge of choosing from a large menu."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "type": "Conversation",
+        "seconds": 40,
+        "transcript": [
+          "Narrator: Listen to a conversation.",
+          "Woman: I noticed that there are new compost bins outside the dining hall.",
+          "Man: I almost tossed my coffee cup in, but then I realized it wasn’t compostable.",
+          "Woman: The signs are a bit cryptic. I saw someone trying to decipher the icons for five minutes. He just gave up!",
+          "Man: At least the university is trying to recycle all this food waste.",
+          "Woman: True. Still, I wish they’d just use words instead of hieroglyphics.",
+          "Man: Maybe it’s a test of our environmental literacy.",
+          "Woman: If so, I’m barely passing. I might have to make myself a cheat sheet."
+        ],
+        "questions": [
+          {
+            "number": 5,
+            "prompt": "What is the main topic of the conversation?",
+            "choices": [
+              "The benefits of composting on campus",
+              "Confusion about new compost bins and signage",
+              "The environmental impact of coffee cups",
+              "How to improve recycling programs"
+            ],
+            "answer": "B",
+            "explanation": [
+              "This is a Main Idea question. The question asks you to identify the overall topic discussed by the speakers. In this conversation, both the woman and the man talk about the new compost bins outside the dining hall, focusing on the confusion caused by unclear signage and the challenges of figuring out what belongs in the bins. They share personal anecdotes about nearly making mistakes and observing others struggle with the icons. Choice B is correct because it captures the central theme: confusion about the new compost bins and their signage.",
+              "Choice A is incorrect, because, although composting is mentioned, the benefits are not discussed.",
+              "Choice C is incorrect since the environmental impact of coffee cups is only briefly referenced and not the main focus.",
+              "Choice D is also incorrect because the conversation does not center on how to improve recycling programs."
+            ]
+          },
+          {
+            "number": 6,
+            "prompt": "What is the woman’s attitude toward the new compost bins?",
+            "choices": [
+              "She is enthusiastic about the environmental initiative.",
+              "She is critical of students who misuse the bins.",
+              "She is frustrated by the unclear instructions.",
+              "She is indifferent to the changes."
+            ],
+            "answer": "C",
+            "explanation": [
+              "This is an Attitude question. An attitude question asks you to determine how a speaker feels about a topic based on their words and tone. In this exchange, the woman expresses frustration with the cryptic signs on the compost bins, describing how someone struggled to interpret the icons and eventually gave up. She jokes about needing a cheat sheet and wishes for clearer instructions, indicating that she finds the current system confusing and inconvenient. Choice C is correct because it reflects her frustration with the unclear instructions.",
+              "Choice A is incorrect because she does not show enthusiasm for the environmental initiative.",
+              "Choice B is incorrect, since she does not criticize other students but rather the signage itself.",
+              "Choice D is incorrect because she is clearly engaged with the issue and not indifferent to the changes."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "type": "Announcement",
+        "seconds": 37,
+        "transcript": [
+          "Narrator: Listen to an announcement at a university outdoor recreation center.",
+          "Announcer: The Outdoor Recreation Center is excited to announce the launch of our new “Guided Hikes Weekend” program next month at Pine Ridge State Park. Registration includes transportation and meals. Please note that spaces are limited, so sign up now before it’s too late. If you’re hoping to just show up the morning of the event, you may find yourself out of luck. For more details, visit the Outdoor Recreation Center website or stop by our office in the Student Union."
+        ],
+        "questions": [
+          {
+            "number": 7,
+            "prompt": "What will happen if students attempt to participate in the activity without signing up in advance?",
+            "choices": [
+              "They will be required to pay a higher registration fee.",
+              "They may not be able to join the event as planned.",
+              "They will be given priority for equipment rental.",
+              "They can only attend the environmental-stewardship workshop."
+            ],
+            "answer": "B",
+            "explanation": [
+              "This is a Factual question. The announcement makes it clear that registration is required and that spaces are limited. It also warns that students who simply show up on the day of the event may be out of luck. This means that those who do not sign up ahead of time are likely to be turned away or unable to participate as they hoped. Choice B is correct because it reflects the practical consequence for students who do not register in advance.",
+              "Choice A is incorrect because there is no mention of an increased fee for latecomers.",
+              "Choice C is incorrect because priority for equipment is not discussed.",
+              "Choice D is incorrect because the announcement does not mention any workshops."
+            ]
+          },
+          {
+            "number": 8,
+            "prompt": "According to the speaker, what is included in the registration?",
+            "choices": [
+              "Food and transportation",
+              "Membership in a club",
+              "A voucher for special hiking equipment",
+              "A free T-shirt"
+            ],
+            "answer": "A",
+            "explanation": [
+              "This is a Factual question. The question asks you to identify a specific piece of explicit information. Choice A is correct because this is almost exactly what is stated by the announcer, who uses the term “meals” instead of “food.”",
+              "Choice B is incorrect because, while a university organization is mentioned, membership in this group is not discussed.",
+              "Choice C is incorrect because, while the activity discussed is hiking, there is no mention of any special equipment needed.",
+              "Choice D is incorrect because the announcement does not mention any kind of clothing."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "type": "Academic talk",
+        "seconds": 117,
+        "transcript": [
+          "Narrator: Listen to a talk at a business-management seminar.",
+          "Speaker: Picture yourself at a busy airport, watching travelers move from gate to gate. Now, imagine that every person is a tiny piece of information, and the airport is a company’s supply chain. The way goods and data flow through a business can be just as complex as air traffic. Today, I want to introduce you to the concept of “just-in-time” inventory management—a strategy that’s changed the way companies operate. Just-in-time, or JIT, means that businesses keep only the inventory they need for immediate production or sales. Instead of stockpiling goods in warehouses, companies receive materials right when they’re needed. This approach can save money, reduce waste, and make operations more efficient. For example, an auto manufacturer using JIT might get car parts delivered the same day they’re needed on the assembly line. But JIT isn’t without its challenges. If a shipment is delayed—even by a few hours—production can grind to a halt. That’s why companies using JIT must have reliable suppliers and strong communication systems. During unexpected events, like a sudden storm or a global crisis, JIT systems can be vulnerable. Some businesses have responded by building backup plans or keeping a small emergency stock. JIT has inspired other industries, too—from restaurants to tech firms. It’s a reminder that timing and coordination are as important in business as they are in travel."
+        ],
+        "questions": [
+          {
+            "number": 9,
+            "prompt": "What is the main focus of the talk?",
+            "choices": [
+              "How airports manage passenger traffic and the challenges involved in coordinating large numbers of travelers",
+              "How companies evaluate and select suppliers to ensure smooth business operations",
+              "How global crises and unexpected events can disrupt established systems in travel and commerce",
+              "How timing and coordination strategies can transform business operations"
+            ],
+            "answer": "D",
+            "explanation": [
+              "This is a Main Idea question. The talk centers on how timing and coordination — specifically through just-in-time inventory management — can transform the way businesses operate. The speaker uses analogies, examples, and discussion of benefits and challenges to show how this strategy impacts efficiency and adaptability in various industries. Therefore, choice D is correct because it captures the broader theme of the talk, not just a specific detail.",
+              "Choice A can be eliminated because the airport analogy is used only as an introduction, not as the main topic.",
+              "Choice B is incorrect since supplier selection is mentioned as a detail, not the central theme.",
+              "Choice C is not supported, as global crises are discussed only as a challenge to JIT, not as the main topic."
+            ]
+          },
+          {
+            "number": 10,
+            "prompt": "According to the speaker, what does just-in-time (JIT) inventory management involve?",
+            "choices": [
+              "Selling products before they are manufactured",
+              "Delivering goods to customers by air",
+              "Receiving materials only when they are needed",
+              "Keeping large amounts of goods in warehouses"
+            ],
+            "answer": "C",
+            "explanation": [
+              "This is a Factual question. The speaker states that just-in-time (JIT) inventory management involves businesses receiving materials only when they are needed for immediate production or sales, rather than stockpiling goods. This is described as the core feature of JIT. Therefore, choice C is correct.",
+              "Choice A is not mentioned in the talk; companies do not sell products before manufacturing them.",
+              "Choice B is incorrect because the delivery method (by air) is not specified as a feature of JIT.",
+              "Choice D is incorrect because it describes the opposite of JIT."
+            ]
+          },
+          {
+            "number": 11,
+            "prompt": "Why does the speaker mention an auto manufacturer getting car parts?",
+            "choices": [
+              "To show how JIT can reduce waste",
+              "To illustrate how JIT works in practice",
+              "To compare JIT with traditional inventory systems",
+              "To explain why some companies prefer warehouses"
+            ],
+            "answer": "B",
+            "explanation": [
+              "This is a Purpose question. The speaker mentions an auto manufacturer getting car parts delivered the same day they are needed to provide a concrete example of how JIT works in practice. This helps listeners visualize the concept and understand its application. Therefore, choice B is correct.",
+              "Choice A is incorrect because, while JIT can reduce waste, the example is used to illustrate the process, not the benefit.",
+              "Choice C is incorrect because the speaker does not directly compare JIT with traditional inventory systems in this example.",
+              "Choice D is not supported, as the example does not explain why some companies prefer warehouses."
+            ]
+          },
+          {
+            "number": 12,
+            "prompt": "What can be inferred about companies that use just-in-time inventory management?",
+            "choices": [
+              "They must rely on dependable suppliers.",
+              "They never experience delays in production.",
+              "They avoid communicating with their suppliers.",
+              "They always keep extra stock on hand."
+            ],
+            "answer": "A",
+            "explanation": [
+              "This is an Inference question. The speaker explains that companies using JIT must have reliable suppliers and strong communication systems, since any delay can halt production. From this, we can infer that companies using JIT rely on dependable suppliers. Therefore, choice A is correct.",
+              "Choice B can be eliminated because the talk mentions that delays can occur.",
+              "Choice C is incorrect since communication is emphasized as important, not avoided.",
+              "Choice D is not supported, as the speaker says some companies keep a small emergency stock, but this is not always the case."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "tracks": [
+      {
+        "number": 8,
+        "type": "Quick response",
+        "seconds": 5,
+        "transcript": [
+          "Woman: How did you manage to do so well on the exam without studying?"
+        ],
+        "questions": [
+          {
+            "number": 1,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "The semester just ended.",
+              "I meet regularly with the teaching assistant.",
+              "Oh, the weather was too nice for studying.",
+              "I actually prefer to study in the library."
+            ],
+            "answer": "B",
+            "explanation": [
+              "The speaker is asking for an explanation of how the listener could be so successful despite limited preparation. The correct response is choice B: “I meet regularly with the teaching assistant.” This answer is appropriate because it directly addresses the question with a plausible strategy that could help someone learn class material. It is relevant, conversational, and socially appropriate.",
+              "Choice A, “The semester just ended,” is unrelated and does not explain how the listener managed to do well on the exam.",
+              "Choice C, “Oh, the weather was too nice for studying,” while on topic, does not respond to the speaker’s question.",
+              "Choice D, “I actually prefer to study in the library,” while on topic, does not respond to the speaker’s question."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "type": "Quick response",
+        "seconds": 5,
+        "transcript": [
+          "Man: The bakery on Main Street is a good breakfast option for students."
+        ],
+        "questions": [
+          {
+            "number": 2,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "Have you ever tried their sourdough bread?",
+              "I just watched a show about baking last night.",
+              "Did you live there very long?",
+              "Yes, there are many options for the class project."
+            ],
+            "answer": "A",
+            "explanation": [
+              "The speaker is making an observation about a local business. The correct response is choice A: “Have you ever tried their sourdough bread?” This reply is appropriate because it continues the topic naturally by referencing a specific item from the bakery, showing interest and engagement. It is a socially appropriate follow-up that fits the context of a casual conversation.",
+              "Choice B, “I just watched a show about baking last night,” is loosely related but does not respond directly to the speaker’s comment.",
+              "Choice C, “Did you live there very long?”, is unrelated to the topic of good places for students to eat breakfast.",
+              "Choice D, “Yes, there are many options for the class project,” shifts the topic and is an illogical reply to the speaker."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "type": "Quick response",
+        "seconds": 4,
+        "transcript": [
+          "Woman: The new student center has a really calming atmosphere."
+        ],
+        "questions": [
+          {
+            "number": 3,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "Probably one day next week.",
+              "No, my dorm is not in the center of campus.",
+              "It’s much better than the old, noisy environment.",
+              "I can’t find my keys, so I’m going to be late."
+            ],
+            "answer": "C",
+            "explanation": [
+              "The speaker is sharing a positive impression of a new student center. The correct response is choice C: “It’s much better than the old, noisy environment.” This reply is appropriate because it expresses agreement through a contrast with the previous situation. It’s conversational, relevant, and socially appropriate.",
+              "Choice A, “Probably one day next week,” is vague and doesn’t respond to the speaker’s observation.",
+              "Choice B, “No, my dorm is not in the center of campus,” shifts the topic and is not an appropriate response to the speaker’s comment.",
+              "Choice D, “I can’t find my keys, so I’m going to be late,” is completely unrelated to the topic of the calming atmosphere at the new student center."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "type": "Quick response",
+        "seconds": 3,
+        "transcript": [
+          "Man: Where do you usually go on the weekends?"
+        ],
+        "questions": [
+          {
+            "number": 4,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "Did you know there’s a state park near campus?",
+              "I just checked the weather.",
+              "I like to go on Sundays when it’s not very busy.",
+              "Yes, I would love to go with you."
+            ],
+            "answer": "A",
+            "explanation": [
+              "The speaker is asking for a personal preference or habit related to spending time outdoors. The correct response is choice A: “Did you know there’s a state park near campus?” This reply is appropriate because it reflects on the speaker’s question, keeping the conversation focused on the topic of weekend destinations. It is socially appropriate and encourages further discussion.",
+              "Choice B, “I just checked the weather,” does not provide a logical or reasonable response to the question.",
+              "Choice C, “I like to go on Sundays when it’s not very busy,” provides a time preference but not a location, which is what the question asked.",
+              "Choice D, “Yes, I would love to go with you,” assumes an invitation that was not made and does not answer the question."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "type": "Conversation",
+        "seconds": 31,
+        "transcript": [
+          "Narrator: Listen to a conversation.",
+          "Woman: How was the shuttle ride to campus this morning?",
+          "Man: It was running late, so I missed my first class.",
+          "Woman: That’s frustrating. Was it the usual driver?",
+          "Man: No, someone new. And he made a few extra stops, for some reason.",
+          "Woman: Maybe he’s still learning the route.",
+          "Man: Possibly. But here’s the odd part—halfway through, the shuttle pulled over, and a city parade passed right in front of us.",
+          "Woman: A parade? On a Tuesday morning?",
+          "Man: Right? I still don’t know what it was for."
+        ],
+        "questions": [
+          {
+            "number": 5,
+            "prompt": "What can be inferred about the man’s experience on the shuttle this morning?",
+            "choices": [
+              "He was surprised by an unusual event.",
+              "He is used to the shuttle running late.",
+              "He thinks the new driver will be replaced soon.",
+              "He felt the delays were out of the driver’s control."
+            ],
+            "answer": "A",
+            "explanation": [
+              "This is an Inference question. An Inference question asks you to draw a conclusion based on information that is implied but not directly stated in the conversation. In this exchange, the man describes several unexpected events: the shuttle was late, the driver was new and stopped frequently, and most surprisingly, a city parade interrupted the route. Choice A is correct because it captures the sense of surprise at the unusual event — the city parade — during his commute.",
+              "Choice B is incorrect because, although the shuttle was late, the man does not indicate that this is a regular occurrence for him.",
+              "Choice C is incorrect since he does not express an opinion about the new driver being replaced.",
+              "Choice D is incorrect because, while he describes delays, he does not specifically attribute them to factors outside the driver’s control."
+            ]
+          },
+          {
+            "number": 6,
+            "prompt": "How did the man feel about the new bus driver?",
+            "choices": [
+              "He was happy to meet the new driver.",
+              "He agreed with the new driver’s opinion.",
+              "He was concerned about the new driver’s feelings.",
+              "He was confused by the new driver’s actions."
+            ],
+            "answer": "D",
+            "explanation": [
+              "This is an Attitude question. The man describes his own surprise at the unusual stops the new bus driver makes and then indicates he does not understand why this is happening. Therefore, choice D is correct.",
+              "Choice A is incorrect because the speaker never suggests this kind of positive feeling about any aspect of the bus trip.",
+              "Choice B is not supported, as the speaker never mentions the driver saying anything.",
+              "Choice C is incorrect because, while the man does acknowledge the woman’s empathy for the driver, he does not report on the driver’s feelings."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "type": "Announcement",
+        "seconds": 36,
+        "transcript": [
+          "Narrator: Listen to an announcement on a university radio station.",
+          "Announcer: The University Art Gallery is pleased to announce the opening of the “Art Across Borders” exhibition, which will run from April tenth through May second. This special event features contemporary works by artists from over a dozen countries, exploring themes of migration, identity, and cultural exchange. In addition to the main exhibition, there will be a series of interactive workshops throughout the month, which we promise you will love. See you there."
+        ],
+        "questions": [
+          {
+            "number": 7,
+            "prompt": "What is the primary focus of the announcement?",
+            "choices": [
+              "To encourage students to submit their own artwork for an upcoming competition",
+              "To inform the university community about an international art exhibition and related events",
+              "To announce changes to the art gallery’s opening hours for the semester",
+              "To recruit volunteers for the campus art club"
+            ],
+            "answer": "B",
+            "explanation": [
+              "This is a Main Idea question. The question asks you to identify the central topic of the announcement. The speaker describes the “Art Across Borders” exhibition, highlighting its international scope, the themes explored by the artists, and the additional workshops. The announcement is intended to inform students and faculty about the exhibition and encourage participation in related activities. Choice B is correct because it captures the main purpose: sharing information about the exhibition and its associated events.",
+              "Choice A is incorrect because the announcement does not mention a competition or call for submissions.",
+              "Choice C is incorrect because there is no mention of changes to gallery hours.",
+              "Choice D is incorrect because the announcement does not focus on recruiting volunteers."
+            ]
+          },
+          {
+            "number": 8,
+            "prompt": "Why does the speaker mention a promise made by the University Art Gallery?",
+            "choices": [
+              "To express frustration with the gallery’s decision",
+              "To suggest a reason for selecting an artist",
+              "To encourage attendance at the workshops",
+              "To inform students about the exhibition design features"
+            ],
+            "answer": "C",
+            "explanation": [
+              "This is a Purpose question. The question asks you to determine why the speaker makes a specific reference. In the announcement, the speaker uses this expression to encourage the listeners and motivate them to attend the workshops. Therefore, choice C is correct.",
+              "Choice A is incorrect because the announcer is not frustrated with the gallery; he represents them in this announcement.",
+              "Choice B is incorrect because the speaker is not trying to give a rationale for any action.",
+              "Choice D is incorrect because the speaker does not give any details about the exhibit design."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "type": "Academic talk",
+        "seconds": 113,
+        "transcript": [
+          "Narrator: Listen to a talk in a history class.",
+          "Speaker: In the heart of many cities, a statue stands quietly in the middle of a busy square. Most people pass by without a second glance, but that statue might hold a story that shaped the city itself. Today, I want to talk about how public monuments have influenced urban development in Europe. Centuries ago, city leaders began placing statues, fountains, and memorials in prominent locations— not just to honor famous individuals, but to guide how people used public spaces. For example, a monument in a central plaza often became a meeting point, a place for celebrations, or even a market hub. Over time, these landmarks helped define the city’s identity and encouraged growth around them. But monuments aren’t just about pride or beauty. They can also be sources of controversy. Sometimes, a statue’s meaning changes as society evolves. A monument that once symbolized unity might later be seen as divisive, especially if it represents a figure whose legacy is debated. In some cases, cities have chosen to relocate or reinterpret monuments to reflect new values. One challenge with public monuments is maintenance. Weather, pollution, and even pigeons can damage stone and metal over the years. Restoration projects can be expensive and require specialized skills. Still, many cities invest in preserving these landmarks because they connect past and present, offering a sense of continuity in a changing world."
+        ],
+        "questions": [
+          {
+            "number": 9,
+            "prompt": "What is the main focus of the talk?",
+            "choices": [
+              "How statues are designed to withstand weather and pollution",
+              "How city leaders select locations for new statues and fountains",
+              "How public monuments have shaped urban development and city identity in Europe",
+              "How controversies over monuments have led to changes in city policies"
+            ],
+            "answer": "C",
+            "explanation": [
+              "This is a Main Idea question. The talk centers on the influence of public monuments on urban development and city identity in Europe. The speaker discusses how monuments guide public space usage, become meeting points, and help define cities, as well as their challenges and changing meanings. Therefore, choice C is correct.",
+              "Choice A can be eliminated because the design of statues is not the main topic.",
+              "Choice B is incorrect since location selection is mentioned only as part of the broader theme.",
+              "Choice D is not supported, as controversies are discussed as one aspect, not as the central focus."
+            ]
+          },
+          {
+            "number": 10,
+            "prompt": "According to the speaker, what is one challenge cities face when maintaining public monuments?",
+            "choices": [
+              "Deciding which monuments should be relocated to new locations",
+              "Managing the cost and expertise required for restoration projects",
+              "Determining which historical figures deserve recognition",
+              "Preventing monuments from being used as market hubs"
+            ],
+            "answer": "B",
+            "explanation": [
+              "This is a Factual question. The speaker states that restoration projects for public monuments can be expensive and require specialized skills. This is described as a significant challenge for cities. Therefore, choice B is correct.",
+              "Choice A is incorrect because relocation is mentioned as a response to controversy, not as a maintenance challenge.",
+              "Choice C is not supported, as the talk does not focus on the selection of historical figures for monuments.",
+              "Choice D is incorrect because the use of monuments as market hubs is described as a historical function, not as a maintenance issue."
+            ]
+          },
+          {
+            "number": 11,
+            "prompt": "What is the speaker’s attitude toward the role of public monuments in cities?",
+            "choices": [
+              "The speaker appreciates how monuments connect past and present and contribute to city life.",
+              "The speaker is frustrated by the cost and difficulty of maintaining monuments.",
+              "The speaker is skeptical about the value of monuments in modern society.",
+              "The speaker is disappointed that monuments often become sources of controversy."
+            ],
+            "answer": "A",
+            "explanation": [
+              "This is an Attitude question. The speaker describes monuments as connecting past and present and offering a sense of continuity in a changing world, which shows appreciation for their role in city life. Therefore, choice A is correct.",
+              "Choice B is incorrect because, although maintenance challenges are mentioned, the speaker does not express frustration.",
+              "Choice C is not supported, as the speaker highlights positive contributions of monuments.",
+              "Choice D is incorrect because the speaker discusses controversy factually, not with disappointment."
+            ]
+          },
+          {
+            "number": 12,
+            "prompt": "What can be inferred about the future of public monuments in European cities?",
+            "choices": [
+              "Cities will likely continue to invest in preserving monuments despite challenges.",
+              "Most monuments will be removed due to changing social values.",
+              "Statues will no longer be placed in central plazas.",
+              "Restoration projects will become unnecessary as new materials are used."
+            ],
+            "answer": "A",
+            "explanation": [
+              "This is an Inference question. The speaker notes that many cities invest in preserving monuments because they connect past and present, despite the expense and difficulty. Choice A is correct because it presents a scenario that is supported by the talk.",
+              "Choice B is incorrect because, while some monuments are relocated or reinterpreted, removal is not presented as the norm.",
+              "Choice C is not supported, as the placement of statues in central plazas is described as a tradition, not something that will end.",
+              "Choice D can be eliminated because, while cities do invest in preservation, the talk does not suggest that restoration will become unnecessary."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "tracks": [
+      {
+        "number": 15,
+        "type": "Quick response",
+        "seconds": 4,
+        "transcript": [
+          "Man: How did you manage to keep your plant alive in your dorm room?"
+        ],
+        "questions": [
+          {
+            "number": 1,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "My father grows mint in his yard.",
+              "Extremely cold and wet this year.",
+              "I returned the library book about gardening.",
+              "I kept it on a sunny windowsill."
+            ],
+            "answer": "D",
+            "explanation": [
+              "The speaker is asking for a specific method or strategy used to keep a plant alive in a dorm room, where it seems it typically struggles. The correct response is choice D: “I kept it on a sunny windowsill.” This answer is appropriate because it provides a clear and relevant explanation that directly addresses the question. It offers a practical solution that aligns with the context.",
+              "Choice A, “My father grows mint in his yard,” is unrelated and shifts the topic to someone else’s gardening habits.",
+              "Choice B, “Extremely cold and wet this year,” is unclear and does not explain how the plant was kept alive in the dorm room.",
+              "Choice C, “I returned the library book about gardening,” is off-topic and does not provide any actionable information."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "type": "Quick response",
+        "seconds": 3,
+        "transcript": [
+          "Woman: The new university pool opens next week."
+        ],
+        "questions": [
+          {
+            "number": 2,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "Are you planning to check it out?",
+              "I’ll just have a tea, please.",
+              "Do you want to see that new movie with me?",
+              "I enjoyed it quite a bit."
+            ],
+            "answer": "A",
+            "explanation": [
+              "The speaker is sharing a piece of news about a campus facility. The correct response is choice A: “Are you planning to check it out?” This reply is appropriate because it acknowledges the speaker’s comment and continues the conversation by expressing interest and prompting further discussion. It is socially appropriate and fits naturally in a casual exchange.",
+              "Choice B, “I’ll just have a tea, please,” is completely unrelated and contextually inappropriate.",
+              "Choice C, “Do you want to see that new movie with me?” shifts the topic to a different activity and does not respond to the speaker’s comment.",
+              "Choice D, “I enjoyed it quite a bit,” assumes prior experience with the pool, which has not opened yet."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "type": "Quick response",
+        "seconds": 5,
+        "transcript": [
+          "Man: The top floor of the engineering building is supposed to have amazing views."
+        ],
+        "questions": [
+          {
+            "number": 3,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "Oh no, that’s too bad.",
+              "We should stop there on the way to class.",
+              "A materials science and engineering major.",
+              "My sister and I went to the zoo just the other day."
+            ],
+            "answer": "B",
+            "explanation": [
+              "The speaker is sharing a positive observation about a campus facility, likely suggesting it is worth visiting. The correct response is choice B: “We should stop there on the way to class.” This reply is appropriate because it builds on the speaker’s comment with a suggestion to take action, showing interest and enthusiasm. It is conversational, socially appropriate, and stays on topic.",
+              "Choice A, “Oh no, that’s too bad,” contradicts the speaker’s positive tone and does not make sense in context.",
+              "Choice C, “A materials science and engineering major,” is vague and is an illogical response to the speaker.",
+              "Choice D, “My sister and I went to the zoo just the other day,” shifts the topic entirely and does not acknowledge the speaker’s observation."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "type": "Quick response",
+        "seconds": 2,
+        "transcript": [
+          "Woman: How do I access my grades?"
+        ],
+        "questions": [
+          {
+            "number": 4,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "Make sure you bring your textbook to class next week.",
+              "Did you hear that the exam will be graded on a curve?",
+              "Aren’t they all on the student portal?",
+              "My grades have improved—thanks."
+            ],
+            "answer": "C",
+            "explanation": [
+              "The speaker is asking for help finding some of her academic records The correct response is choice C: “Aren’t they all on the student portal?” This reply is appropriate because it offers a practical and relevant suggestion that directly addresses the speaker’s question. It is helpful, socially appropriate, and fits the context of troubleshooting or providing assistance.",
+              "Choice A, “Make sure you bring your textbook to class next week,” is unrelated and does not address the issue of account access.",
+              "Choice B, “Did you hear that the exam will be graded on a curve?” shifts the topic entirely to a future event.",
+              "Choice D, “My grades have improved, thanks,” is not an appropriate response to the speaker’s question, and the use of “thanks” here is unclear."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 19,
+        "type": "Conversation",
+        "seconds": 36,
+        "transcript": [
+          "Narrator: Listen to a conversation.",
+          "Man: How did your laptop repairs turn out?",
+          "Woman: The campus tech bar replaced the battery and updated the software.",
+          "Man: That’s a relief. So everything is working as expected?",
+          "Woman: Mostly, but when I opened my computer bag, I found a folder containing a set of blueprints for a campus greenhouse.",
+          "Man: Blueprints? That’s odd.",
+          "Woman: I double-checked—they definitely weren’t mine. The technician said they must have accidentally swapped computer bags with another repair.",
+          "Man: Well, maybe you’ve inherited a secret project.",
+          "Woman: If I start getting emails about plant growth, I’ll let you know."
+        ],
+        "questions": [
+          {
+            "number": 5,
+            "prompt": "Why does the woman mention finding blueprints in her computer bag?",
+            "choices": [
+              "To explain why the computer needs more repairs",
+              "To show that she is interested in architecture",
+              "To share an unexpected discovery after the repair",
+              "To complain about the technician’s work"
+            ],
+            "answer": "C",
+            "explanation": [
+              "This is a Purpose question. A Purpose question asks you to determine why a speaker brings up a particular detail or topic in the conversation. In this exchange, the woman mentions the blueprints for a campus greenhouse to share an unexpected discovery she made after her laptop was repaired. She explains that the files were not hers and that the technician suggested they came from another repair job, highlighting the unusual and surprising nature of the situation. Choice C is correct because it reflects her intent to share something unexpected and odd that happened as a result of the repair.",
+              "Choice A is incorrect because she does not indicate that her computer needs further repairs.",
+              "Choice B is incorrect since she does not express interest in architecture; the blueprints are simply a mix-up.",
+              "Choice D is incorrect because, while she mentions the technician, she does not complain about the quality of the work."
+            ]
+          },
+          {
+            "number": 6,
+            "prompt": "What can be inferred about the woman’s reaction to finding the blueprints?",
+            "choices": [
+              "She is worried about the security breach.",
+              "She plans to return the documents immediately.",
+              "She wants to build a greenhouse.",
+              "She is amused by the mix-up."
+            ],
+            "answer": "D",
+            "explanation": [
+              "This is an Inference question. An Inference question asks you to draw a conclusion about a speaker’s feelings or attitude based on what is said and how it is said. In this conversation, the woman describes the discovery of the blueprints as odd and jokes about inheriting a secret project and receiving emails about plant growth. Her tone is lighthearted and playful, suggesting that she is amused by the mix-up rather than upset or concerned. Choice D is correct because it best captures her amused reaction.",
+              "Choice A is incorrect because she does not express worry about data security.",
+              "Choice B is incorrect since she does not mention returning the documents.",
+              "Choice C is incorrect because she does not show any intention to build a greenhouse; she treats the situation as a humorous mistake."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 20,
+        "type": "Announcement",
+        "seconds": 42,
+        "transcript": [
+          "Narrator: Listen to an announcement at a university fitness center.",
+          "Announcer: The fitness center is excited to introduce the “Spring Wellness Challenge,” a four-week program designed to help you build healthy habits on campus. Participants will receive a personalized fitness plan, access to weekly classes, and nutrition workshops. Registration is open now and will close next Friday. Please note that you must attend an orientation session before participating. To reiterate: Attendance at an orientation session is mandatory! For more information or to sign up, visit the fitness center website."
+        ],
+        "questions": [
+          {
+            "number": 7,
+            "prompt": "What is the main focus of the announcement?",
+            "choices": [
+              "To explain changes to the gym’s operating hours",
+              "To recruit volunteers for the university’s fitness center",
+              "To inform students about a new research study on nutrition",
+              "To encourage participation in the new campus-wide wellness program"
+            ],
+            "answer": "D",
+            "explanation": [
+              "This is a Main Idea question. The question asks you to identify the central purpose of the announcement. The speaker describes the Spring Wellness Challenge, including its duration, activities, requirements, and how to sign up. The announcement is designed to motivate students to join the new wellness program and highlights the benefits of participating. Choice D is correct because it captures the main intent: encouraging students to take part in the campus-wide wellness initiative.",
+              "Choice A is incorrect because the announcement does not discuss changes to gym hours.",
+              "Choice B is incorrect because the announcement is not about recruiting volunteers.",
+              "Choice C is incorrect because, although nutrition is mentioned as part of the program, the announcement is not about a research study but about a multi-week challenge."
+            ]
+          },
+          {
+            "number": 8,
+            "prompt": "What can be inferred about students who try to participate in the Spring Wellness Challenge without attending the orientation session?",
+            "choices": [
+              "They will be allowed to join group classes but not workshops.",
+              "They will not be permitted to participate in the program.",
+              "They will be required to pay an additional fee.",
+              "They can only compete for prizes if they attend the orientation."
+            ],
+            "answer": "B",
+            "explanation": [
+              "This is an Inference question. The question asks you to draw a logical conclusion based on the information in the announcement. The speaker states that attending an orientation session is required before participating, emphasizing that it is mandatory. This suggests that students who do not attend orientation may not be allowed to take part in the challenge at all. Choice B is correct because it reflects the likely consequence for students who do not fulfill the orientation requirement.",
+              "Choice A is incorrect because there is no mention of partial participation.",
+              "Choice C is incorrect because no additional fee is discussed.",
+              "Choice D is incorrect because the announcement does not mention prizes."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 21,
+        "type": "Academic talk",
+        "seconds": 130,
+        "transcript": [
+          "Narrator: Listen to a talk in a biology class.",
+          "Speaker: When you think of animal migration, you might picture birds flying south for the winter or wildebeest crossing the Serengeti. But today, we’ll discuss a lesser-known phenomenon: vertical migration in the ocean. This daily movement, known as diel vertical migration, involves billions of marine organisms traveling up and down through the water column—often covering hundreds of meters—every single day. At dusk, tiny creatures like zooplankton, shrimp, and some fish rise from the deep, dark waters to the ocean’s surface to feed on microscopic algae. By dawn, they retreat back to the depths, escaping predators that rely on daylight to hunt. This massive migration is considered the largest animal movement on Earth by biomass, yet it happens mostly unnoticed, beneath the waves. Why do these organisms go to such lengths? The answer lies in survival. By feeding at the surface under the cover of darkness and hiding in the depths during the day, they reduce their risk of being eaten. This behavior also plays a crucial role in the ocean’s carbon cycle. As these animals feed and excrete waste, they transport carbon from the surface to deeper waters, helping to regulate the planet’s climate. However, this migration isn’t without challenges. Changes in ocean temperature, light pollution from ships, and declining oxygen levels can disrupt these patterns, with unknown consequences for marine ecosystems. Studying vertical migration not only reveals the hidden rhythms of the ocean but also highlights the delicate balance that sustains life on our planet."
+        ],
+        "questions": [
+          {
+            "number": 9,
+            "prompt": "What is the speaker’s attitude toward the phenomenon of diel vertical migration in the ocean?",
+            "choices": [
+              "The speaker is fascinated by its scale and importance for the planet.",
+              "The speaker is skeptical about its impact on marine ecosystems.",
+              "The speaker is indifferent to the challenges faced by marine organisms.",
+              "The speaker is disappointed by the lack of research on the topic."
+            ],
+            "answer": "A",
+            "explanation": [
+              "This is an Attitude question. The speaker describes diel vertical migration as “the largest animal movement on Earth by biomass” and highlights its crucial role in the ocean’s carbon cycle and climate regulation. Phrases like “reveals the hidden rhythms of the ocean” and “highlights the delicate balance that sustains life” show fascination and appreciation. Therefore, choice A is correct.",
+              "Choices B and C are incorrect because the speaker emphasizes the importance and complexity of the phenomenon, not skepticism or indifference.",
+              "Choice D is not supported, as the speaker discusses ongoing research and the significance of studying this migration."
+            ]
+          },
+          {
+            "number": 10,
+            "prompt": "Why does the speaker mention that these marine organisms travel “up and down through the water column—often covering hundreds of meters—every single day”?",
+            "choices": [
+              "To explain why ocean temperatures are rising",
+              "To illustrate the remarkable scale and regularity of vertical migration",
+              "To compare marine migration with land animal migration",
+              "To highlight the dangers of deep-sea exploration"
+            ],
+            "answer": "B",
+            "explanation": [
+              "This is a Purpose question. The speaker describes the daily movement of marine organisms to emphasize how extensive and regular diel vertical migration is, calling it “the largest animal movement on Earth by biomass.” This detail helps listeners appreciate the phenomenon’s scale and significance. Therefore, choice B is correct.",
+              "Choice A is incorrect because the focus is not on temperature.",
+              "Choice C is not supported, as the comparison to land migration is only briefly mentioned.",
+              "Choice D is not relevant to the speaker’s intent."
+            ]
+          },
+          {
+            "number": 11,
+            "prompt": "How does the speaker help listeners understand the importance of diel vertical migration?",
+            "choices": [
+              "By comparing it to the migration of birds and wildebeest",
+              "By listing the scientific names of all participating species",
+              "By focusing solely on the challenges of ocean pollution",
+              "By describing the feeding and hiding behaviors of marine organisms"
+            ],
+            "answer": "D",
+            "explanation": [
+              "This is a Method question. The speaker explains diel vertical migration by narrating the behaviors of marine organisms — how they rise to the surface at night to feed and retreat to the depths by day to avoid predators. This narrative approach helps listeners visualize the process and understand its ecological importance. Therefore, choice D is correct.",
+              "Choice A is incorrect because the comparison is used as a hook, not as the main explanatory method.",
+              "Choice B is not supported, as the speaker does not list scientific names.",
+              "Choice C is incorrect because the talk covers more than just pollution."
+            ]
+          },
+          {
+            "number": 12,
+            "prompt": "According to the talk, what role does diel vertical migration play in the ocean’s carbon cycle?",
+            "choices": [
+              "It increases the amount of oxygen at the surface.",
+              "It causes a decrease in ocean temperature.",
+              "It helps transport carbon from the surface to deeper waters.",
+              "It prevents predators from hunting at night."
+            ],
+            "answer": "C",
+            "explanation": [
+              "This is a Factual question. The speaker states that as marine animals feed at the surface and excrete waste, they “transport carbon from the surface to deeper waters, helping to regulate the planet’s climate.” Therefore, choice C is correct.",
+              "Choice A is incorrect because it is not mentioned.",
+              "Choice B is incorrect because it is not discussed in the talk.",
+              "Choice D is incorrect because it is a detail about predator avoidance but not about the carbon cycle."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "tracks": [
+      {
+        "number": 22,
+        "type": "Quick response",
+        "seconds": 3,
+        "transcript": [
+          "Woman: Why did you decide to join the robotics club?"
+        ],
+        "questions": [
+          {
+            "number": 1,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "The bookstore closes at six p.m.",
+              "It should offer some fun design challenges.",
+              "I’ll reschedule the meeting since so many cannot attend.",
+              "It’s a book about robots."
+            ],
+            "answer": "B",
+            "explanation": [
+              "The speaker is asking for a reason behind the decision to join the robotics club. The correct response is choice B: “It should offer some fun design challenges.” This reply is appropriate because it directly answers the question with a personal motivation that aligns with the context of joining a club.",
+              "Choice A, “The bookstore closes at six p.m.”, is unrelated and does not explain the decision to join the club.",
+              "Choice C, “I’ll reschedule the meeting since so many cannot attend,” shifts the topic to scheduling and does not address the speaker’s question.",
+              "Choice D, “It’s a book about robots,” makes an unclear reference to a book, which is never mentioned by the speaker."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 23,
+        "type": "Quick response",
+        "seconds": 4,
+        "transcript": [
+          "Man: The walk to the grocery store was a lot longer than I expected."
+        ],
+        "questions": [
+          {
+            "number": 2,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "Would you like some tomatoes?",
+              "I never realized how far it was.",
+              "Are you sure that was just last month?",
+              "On the next street over."
+            ],
+            "answer": "B",
+            "explanation": [
+              "The speaker is expressing surprise about the length of a walk. The correct response is choice B: “I never realized how far it was.” This reply is appropriate because it acknowledges a shared experience and shows agreement. It is conversational and socially appropriate.",
+              "Choice A, “Would you like some tomatoes?”, is an illogical offer. This is not a socially appropriate reply to the speaker.",
+              "Choice C, “Are you sure that was just last month?”, introduces confusion and does not build on the speaker’s observation.",
+              "Choice D, “On the next street over,” is vague and does not address the speaker’s experience."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 24,
+        "type": "Quick response",
+        "seconds": 5,
+        "transcript": [
+          "Woman: The outdoor concert drew a much bigger crowd compared to last year."
+        ],
+        "questions": [
+          {
+            "number": 3,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "Thank you—that was so helpful.",
+              "Have you ordered yet?",
+              "I barely found a spot to sit—there were so many people.",
+              "Do you have to study this weekend?"
+            ],
+            "answer": "C",
+            "explanation": [
+              "The speaker is commenting on the unexpectedly large turnout at an event. The correct response is choice C: “I barely found a spot to sit — there were so many people.” This reply is appropriate because it reinforces the speaker’s observation with a personal experience that illustrates the crowd size. It is conversational, relevant, and socially appropriate.",
+              "Choice A, “Thank you — that was so helpful,” is unrelated and does not respond to the speaker’s comment.",
+              "Choice B, “Have you ordered yet?”, shifts the topic entirely.",
+              "Choice D, “Do you have to study this weekend?”, is off-topic and does not acknowledge the speaker’s remark."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 25,
+        "type": "Quick response",
+        "seconds": 2,
+        "transcript": [
+          "Man: How do I register for classes?"
+        ],
+        "questions": [
+          {
+            "number": 4,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "You can get free editing services there.",
+              "Yes, I am available to join you.",
+              "I prefer evening classes to morning classes.",
+              "Have you met with your advisor yet?"
+            ],
+            "answer": "D",
+            "explanation": [
+              "The speaker is asking for help with a specific process — registering for classes. The correct response is choice D: “Have you met with your advisor yet?” This reply is appropriate because it offers a logical and helpful next step in the registration process. It is relevant, socially appropriate, and encourages further action.",
+              "Choice A, “You can get free editing services there,” is unrelated and does not address the question.",
+              "Choice B, “Yes, I am available to join you,” is vague and does not respond to the topic of class registration.",
+              "Choice C, “I prefer evening classes to morning classes”, introduces a new topic and does not help with the registration process."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "type": "Conversation",
+        "seconds": 30,
+        "transcript": [
+          "Narrator: Listen to a conversation.",
+          "Woman: Hey, did you ever get that library book you ordered?",
+          "Man: No! After the interlibrary loan service mistakenly sent it to a university in Toronto, that university library returned it to the sender in Vancouver!",
+          "Woman: All the way back to Vancouver?",
+          "Man: Exactly. Apparently, they couldn’t just forward it here.",
+          "Woman: That’s funny. So what happens now?",
+          "Man: The librarian said Vancouver will resend it and it should be here in a few days.",
+          "Woman: That book’s seen more of Canada than I have."
+        ],
+        "questions": [
+          {
+            "number": 5,
+            "prompt": "What happened to the man’s library book?",
+            "choices": [
+              "It was lost in the local library.",
+              "It was sent to the wrong university’s library.",
+              "It was damaged.",
+              "It was immediately checked out by someone else."
+            ],
+            "answer": "B",
+            "explanation": [
+              "This is a Factual question. A Factual question asks you to identify specific information that is directly stated in the conversation. In this exchange, the man explains that his book was mistakenly shipped from a library in Vancouver to one at a university in Toronto, rather than to the library at the speakers’ university. Choice B is correct because it accurately reflects what happened: the book was sent to a library in another city by mistake.",
+              "Choice A is incorrect because the book was not lost in the local library.",
+              "Choice C is incorrect since there is no mention of any damage to the book.",
+              "Choice D is incorrect because there is no mention of the book being checked out by someone else."
+            ]
+          },
+          {
+            "number": 6,
+            "prompt": "What is the woman’s attitude toward the situation with the library book?",
+            "choices": [
+              "She thinks the man should be worried about his library account.",
+              "She feels sad that she cannot check out the book.",
+              "She thinks the unusual turn of events is funny.",
+              "She is annoyed by the inconvenience."
+            ],
+            "answer": "C",
+            "explanation": [
+              "This is an Attitude question. An Attitude question asks you to determine how a speaker feels about a situation based on their words and tone. In this conversation, the woman reacts to the story of the library book ending up back in Vancouver with surprise and humor, joking that the book has “seen more of Canada than I have.” Her comments show that she finds the unusual turn of events funny, rather than worrying about the man’s library account, feeling sad about not being able to check out the book, or being annoyed by the inconvenience. Choice C is correct because it best captures her amused and lighthearted attitude.",
+              "Choice A is incorrect because she does not suggest that the man should be worried about his account.",
+              "Choice B is incorrect since she does not mention wanting to check out the book herself.",
+              "Choice D is incorrect because she does not show annoyance about the situation."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "type": "Announcement",
+        "seconds": 47,
+        "transcript": [
+          "Narrator: Listen to an announcement on a university campus.",
+          "Announcer: The university will be conducting an emergency preparedness drill next Wednesday at 2 p.m. During the drill, all campus buildings will be evacuated, and everyone must proceed to the designated assembly areas outside. Please review the evacuation maps posted at building exits and familiarize yourself with the nearest routes. The drill is expected to last approximately 30 minutes, and classes or activities scheduled during this time will be temporarily paused. If you require assistance, notify your instructor in advance so arrangements can be made."
+        ],
+        "questions": [
+          {
+            "number": 7,
+            "prompt": "How does the announcer help students prepare for the emergency drill?",
+            "choices": [
+              "By describing the history of past emergencies on campus",
+              "By offering extra credit to those who participate",
+              "By listing the names of the campus safety officers",
+              "By inviting students to review posted evacuation maps"
+            ],
+            "answer": "D",
+            "explanation": [
+              "This is a Method question. The question asks you to identify how the announcer guides students to get ready for the emergency drill. In the announcement, the speaker tells students to look at the evacuation maps posted near building exits and to become familiar with the nearest routes. This approach gives students a clear, practical step to take in advance, ensuring they know what to do and where to go during the drill. Choice D is correct because it reflects the announcer’s strategy of encouraging students to actively review important safety information before the event.",
+              "Choice A is incorrect because the announcement does not mention past emergencies.",
+              "Choice B is incorrect because there is no mention of extra credit for participation.",
+              "Choice C is incorrect because the speaker does not list the names of safety officers."
+            ]
+          },
+          {
+            "number": 8,
+            "prompt": "Which of the following can be inferred about classes following the emergency drill?",
+            "choices": [
+              "Classes will resume at approximately 2:30 p.m.",
+              "Classes will be canceled until Thursday morning.",
+              "Classes will resume after students receive an email from the Office of Emergency Management.",
+              "Classes will be held outside for the rest of the day."
+            ],
+            "answer": "A",
+            "explanation": [
+              "This is an Inference question. The question asks you to draw a logical conclusion about what will happen to classes after the emergency drill. The announcement states that the drill will begin at 2 p.m., is expected to last about 30 minutes, and that classes or activities scheduled during this time will be temporarily paused. Although the announcement does not state the exact time classes will resume, it is reasonable to infer that classes will continue once the drill ends, which would be around 2:30 p.m. Choice A is correct because it reflects the most likely scenario based on the duration of the drill.",
+              "Choice B is incorrect because there is no indication that classes will be canceled for the rest of the day or until the next morning.",
+              "Choice C is incorrect because the announcement does not mention waiting for an email before resuming classes.",
+              "Choice D is incorrect because there is no suggestion that classes will be held outside after the drill."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "type": "Academic talk",
+        "seconds": 118,
+        "transcript": [
+          "Narrator: Listen to a talk in a social sciences class.",
+          "Speaker: When we think about the senses, most of us focus on sight, hearing, taste, touch, and smell. But there’s another sense that quietly shapes our daily lives: proprioception, sometimes called the “sixth sense.” Proprioception is our body’s ability to sense its own position, movement, and balance without conscious thought. Imagine closing your eyes and touching your nose with your finger. You don’t need to see your hand to know where it is—that’s proprioception at work. Specialized nerve endings in our muscles, tendons, and joints constantly send information to the brain about limb position and movement. Proprioception allows us to walk without looking at our feet, type on a keyboard without watching our fingers, or catch a ball on instinct. The benefits are immense. Proprioception enables athletes to perform complex maneuvers, helps dancers maintain posture, and allows everyone to move safely. However, it can be disrupted by injury, neurological conditions, or fatigue, leading to clumsiness or loss of coordination. Rehabilitation for stroke patients, for example, often includes exercises to retrain proprioceptive awareness. Researchers are now exploring how technology—like virtual reality and wearable sensors—can enhance or restore proprioceptive abilities. Yet, there are challenges: over reliance on technology might reduce our natural skills, and not all interventions work equally well for everyone. Understanding proprioception not only deepens our appreciation for the body’s hidden abilities but also opens new avenues for therapy, sports, and robotics, where mimicking this “sixth sense” could revolutionize how machines interact with the world."
+        ],
+        "questions": [
+          {
+            "number": 9,
+            "prompt": "What is the main topic of the talk?",
+            "choices": [
+              "How proprioception develops in children",
+              "The role of proprioception in emotional regulation",
+              "The concept and significance of proprioception",
+              "How proprioception works in conjunction with other senses"
+            ],
+            "answer": "C",
+            "explanation": [
+              "This is a Main Idea question. The speaker introduces proprioception as a “sixth sense” and explains its role in sensing body position, movement, and balance. Throughout the talk, the speaker describes how proprioception works, along with its benefits, challenges, and applications in therapy, sports, and robotics. Therefore, choice C is correct because the central focus of the talk is the concept and significance of proprioception.",
+              "Choice A is incorrect because the speaker never talks about how proprioception develops in children.",
+              "Choice B is incorrect because emotions are never mentioned in the passage.",
+              "Choice D is not supported because the speaker never explicitly discusses how proprioception works in conjunction with other senses."
+            ]
+          },
+          {
+            "number": 10,
+            "prompt": "Why does the speaker mention closing your eyes and touching your nose with your finger?",
+            "choices": [
+              "To compare proprioception with other senses",
+              "To introduce the concept of balance",
+              "To highlight the importance of conscious thought in movement",
+              "To illustrate how proprioception works without visual input"
+            ],
+            "answer": "D",
+            "explanation": [
+              "This is a Purpose question. The speaker asks listeners to imagine closing their eyes and touching their nose to illustrate proprioception in action — how the body senses limb position without visual input. This example helps clarify the concept for the audience by providing a relatable scenario. Therefore, choice D is correct.",
+              "Choice A is incorrect because the example does not compare proprioception with other senses.",
+              "Choice B is not supported, as balance is mentioned elsewhere but not the focus of this example.",
+              "Choice C is incorrect because the speaker emphasizes unconscious movement, not conscious thought."
+            ]
+          },
+          {
+            "number": 11,
+            "prompt": "How does the speaker explain the importance of proprioception in daily life?",
+            "choices": [
+              "By describing its benefits for athletes, dancers, and rehabilitation",
+              "By listing and explaining the five traditional senses",
+              "By providing evidence from recent scientific studies",
+              "By comparing human proprioception to animal instincts"
+            ],
+            "answer": "A",
+            "explanation": [
+              "This is a Method question. The speaker explains the importance of proprioception by describing its benefits for athletes, dancers, and rehabilitation patients, and by highlighting how it enables safe movement for everyone. This approach uses practical examples to show the relevance of proprioception in daily life. Therefore, Choice A is correct.",
+              "Choice B is incorrect because listing the five senses is only used to introduce the topic.",
+              "Choice C is not supported, as the speaker does not quote scientific studies.",
+              "Choice D is incorrect because animal instincts are not discussed."
+            ]
+          },
+          {
+            "number": 12,
+            "prompt": "How does the speaker feel about the potential of technology to enhance proprioceptive abilities?",
+            "choices": [
+              "The speaker is skeptical that technology can help most people.",
+              "The speaker acknowledges both the promise and the challenges of technological interventions.",
+              "The speaker is enthusiastic about replacing natural skills with technology.",
+              "The speaker is indifferent to technological advances in this area."
+            ],
+            "answer": "B",
+            "explanation": [
+              "This is an Attitude question. The speaker discusses how technology like virtual reality and wearable sensors may enhance or restore proprioceptive abilities but also notes challenges such as over reliance and variable effectiveness. The speaker’s language acknowledges both the promise and the limitations of technological interventions, showing a balanced and thoughtful perspective. Therefore, choice B is correct.",
+              "Choice A is incorrect because the speaker does not express skepticism about technology’s usefulness for most people.",
+              "Choice C is not supported, as the speaker does not advocate replacing natural skills with technology.",
+              "Choice D is incorrect because the speaker is clearly engaged with the topic."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "tracks": [
+      {
+        "number": 29,
+        "type": "Quick response",
+        "seconds": 3,
+        "transcript": [
+          "Man: Why did you leave early for class today?"
+        ],
+        "questions": [
+          {
+            "number": 1,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "I decided to walk instead of taking the bus.",
+              "What day is your project due this week?",
+              "Usually sparkling water, why?",
+              "I think it starts at 8 p.m."
+            ],
+            "answer": "A",
+            "explanation": [
+              "The speaker is asking for a reason behind the decision to leave early for class. The correct response is Choice A: “I decided to walk instead of taking the bus.” This reply is appropriate because it provides a clear and relevant explanation — walking typically takes longer than taking the bus, which justifies leaving early. It is conversational and directly answers the question.",
+              "Choice B, “What day is your project due this week?”, is unrelated and shifts the topic.",
+              "Choice C, “Usually sparkling water, why?”, is completely off-topic in this context.",
+              "Choice D, “I think it starts at 8 p.m.”, refers to a class time but does not explain why the speaker left early. This task tests the ability to respond to a request for reasoning with a contextually appropriate and logical answer."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 30,
+        "type": "Quick response",
+        "seconds": 4,
+        "transcript": [
+          "Woman: Our dining hall just started selling more vegetarian options."
+        ],
+        "questions": [
+          {
+            "number": 2,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "Can I help you with that?",
+              "No, but I can cook.",
+              "Isn’t it about time?",
+              "I usually have lunch around noon."
+            ],
+            "answer": "C",
+            "explanation": [
+              "The speaker is sharing a piece of news about a new offering at the dining hall. The correct response is choice C: “Isn’t it about time?” This reply is appropriate because it continues the topic naturally, commenting on the timing of the change.",
+              "Choice A, “Can I help you with that?”, is vague and does not relate to the speaker’s observation.",
+              "Choice B, “No, but I can cook,” shifts the topic to personal abilities and does not connect to the speaker’s observation about the dining hall.",
+              "Choice D, “I usually have lunch around noon,” is off-topic and does not acknowledge or build on the speaker’s comment."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 31,
+        "type": "Quick response",
+        "seconds": 3,
+        "transcript": [
+          "Man: The chemistry lab is open every Saturday morning."
+        ],
+        "questions": [
+          {
+            "number": 3,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "The professor’s office is on the third floor.",
+              "The grocery store closes at eleven p.m.",
+              "My chemistry professor this semester is the best.",
+              "It’s never crowded during the weekend."
+            ],
+            "answer": "D",
+            "explanation": [
+              "The speaker is sharing a factual statement about the schedule of a campus facility. The correct response is choice D: “It’s never crowded during the weekend.” This reply is appropriate because it acknowledges the speaker’s comment by adding more detail, likely from personal experience. It is conversational and socially appropriate.",
+              "Choice A, “The professor’s office is on the third floor,” is unrelated.",
+              "Choice B, “The grocery store closes at eleven p.m.”, shifts the topic entirely.",
+              "Choice C, “My chemistry professor this semester is the best,” is loosely related but does not directly respond to the speaker’s comment about the lab schedule."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 32,
+        "type": "Quick response",
+        "seconds": 3,
+        "transcript": [
+          "Woman: Have you seen the final exam schedule?"
+        ],
+        "questions": [
+          {
+            "number": 4,
+            "prompt": "Choose the best response.",
+            "choices": [
+              "I did well on that exam.",
+              "I don’t think it’s been published yet.",
+              "He said that he had trouble concentrating.",
+              "Every Monday morning at nine."
+            ],
+            "answer": "B",
+            "explanation": [
+              "The speaker is asking a direct question about the listener’s experience and knowledge. The correct response is choice B: “I don’t think it’s been published yet.” This reply is appropriate because it offers an indirect reply by explaining why the listener is not aware of the schedule. It is conversational and contextually relevant.",
+              "Choice A, “I did well on that exam,” is topically related, but refers to a past event and does not address the question.",
+              "Choice C, “He said that he had trouble concentrating,” is off-topic.",
+              "Choice D, “Every Monday morning at nine,” does describe a schedule but is illogical in the context of an upcoming exam, and it does not answer the speaker’s question."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 33,
+        "type": "Conversation",
+        "seconds": 41,
+        "transcript": [
+          "Narrator: Listen to a conversation.",
+          "Woman: I was halfway to class this morning when I realized I’d grabbed my roommate’s backpack instead of mine.",
+          "Man: Seriously? How did that happen?",
+          "Woman: We both leave our backpacks by the door, and hers looks almost identical to mine. I didn’t notice until I tried to find my headphones and found a pair of ballet shoes instead.",
+          "Man: That’s awkward.",
+          "Woman: It gets better. When I got back to my dorm, my roommate was waiting outside with my backpack. She’d made it all the way to her class before realizing what had happened.",
+          "Man: At least you both got a good story out of it."
+        ],
+        "questions": [
+          {
+            "number": 5,
+            "prompt": "What is the main topic of the conversation?",
+            "choices": [
+              "The woman’s new backpack",
+              "The benefits of carrying a backpack",
+              "How to purchase the right backpack",
+              "A mix-up involving two similar backpacks"
+            ],
+            "answer": "D",
+            "explanation": [
+              "This is a Main Idea question. A Main Idea question asks you to identify the overall topic discussed by the speakers. In this conversation, the woman describes accidentally taking her roommate’s backpack instead of her own and then describes how the mix-up affected her and her roommate’s morning routines. Choice D is correct because it captures the central theme: a mix-up involving two similar backpacks.",
+              "Choice A is incorrect because the woman does not talk about any backpack being “new.”",
+              "Choice B is incorrect since the benefits of using a backpack are not discussed.",
+              "Choice C is incorrect because the conversation does not mention shopping for anything."
+            ]
+          },
+          {
+            "number": 6,
+            "prompt": "How did the woman help the man understand how the event occurred?",
+            "choices": [
+              "By describing similarities between the two backpacks",
+              "By quoting her neighbor’s reaction",
+              "By showing a picture of the backpacks",
+              "By explaining the contents of each backpack"
+            ],
+            "answer": "A",
+            "explanation": [
+              "This is a Method question. A Method question asks you to identify how a speaker explains or clarifies something in the conversation. In this case, the woman helps the man understand the mix-up by describing the similarities between her backpack and her roommate’s — both are left by the door and look almost identical. She recounts how she only realized the mistake when she found ballet shoes instead of headphones, illustrating the confusion through specific details. Choice A is correct because she explains the situation by describing the similarities between the two backpacks.",
+              "Choice B is incorrect because she does not quote her neighbor’s reaction to the mix-up.",
+              "Choice C is incorrect since she does not show a picture of the backpacks.",
+              "Choice D is incorrect because, although she mentions the contents, her main method is to highlight the backpacks’ appearance and placement."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 34,
+        "type": "Announcement",
+        "seconds": 44,
+        "transcript": [
+          "Narrator: Listen to an announcement in a university student center.",
+          "Announcer: The Environmental Action Club is excited to announce our “Campus Green Initiative,” launching next month. We’ll be organizing weekly clean-up events, tree-planting days, and educational workshops on sustainability. All students are welcome to participate, regardless of prior experience. Refreshments will be provided at each event. If you’re interested in a leadership role, applications for event coordinators are now open and can be submitted through our club website. We will need all the help we can get! For more details, please visit our website."
+        ],
+        "questions": [
+          {
+            "number": 7,
+            "prompt": "What is one way students can get involved in the Campus Green Initiative?",
+            "choices": [
+              "By applying for a leadership position as an event coordinator",
+              "By enrolling in a for-credit sustainability course",
+              "By attending a club-sponsored study abroad trip",
+              "By purchasing tickets for the annual fundraising gala"
+            ],
+            "answer": "A",
+            "explanation": [
+              "This is a Factual question. The question asks you to identify a specific way students can participate in the Campus Green Initiative. The announcement states that students can apply for event coordinator positions if they are interested in leadership roles. Choice A is correct because it directly reflects this opportunity.",
+              "Choice B is incorrect because the announcement does not mention a for-credit course.",
+              "Choice C is incorrect because there is no mention of a study abroad trip.",
+              "Choice D is incorrect because the announcement does not mention a fundraising gala."
+            ]
+          },
+          {
+            "number": 8,
+            "prompt": "How does the announcer feel about student participation in the Campus Green Initiative?",
+            "choices": [
+              "The announcer is indifferent about whether students join.",
+              "The announcer is enthusiastic, encouraging all students to get involved.",
+              "The announcer is concerned that only experienced members will participate.",
+              "The announcer is frustrated by past low turnout at events."
+            ],
+            "answer": "B",
+            "explanation": [
+              "This is an Attitude question. The question asks you to interpret the announcer’s feelings about student involvement. Throughout the announcement, the speaker uses positive language, welcomes all students regardless of experience, and expresses hope that many will join in making a difference. Choice B is correct because it reflects the announcer’s enthusiastic and encouraging attitude.",
+              "Choice A is incorrect because the announcer clearly cares about participation.",
+              "Choice C is incorrect because the announcer specifically says all students are welcome, not just experienced members.",
+              "Choice D is incorrect because there is no mention of frustration or past low turnout."
+            ]
+          }
+        ]
+      },
+      {
+        "number": 35,
+        "type": "Academic talk",
+        "seconds": 120,
+        "transcript": [
+          "Narrator: Listen to a talk in a physics class.",
+          "Speaker: Have you ever noticed how a microwave oven heats your food unevenly—sometimes the edges are piping hot, while the center is still cold? It’s a small mystery that’s actually tied to a much bigger concept in physics: resonance. Let me tell you about a time I tried to reheat leftover lasagna. I set the timer for two minutes, but when I took it out, the cheese on top was bubbling, while the noodles underneath were barely warm. That’s because microwaves use a specific frequency of electromagnetic waves to excite water molecules in food. When those waves hit the right spot, the molecules vibrate more, generating heat. But if the food isn’t spread out evenly, or if it’s too thick, some parts absorb more energy than others. This idea of resonance isn’t just for kitchen appliances. It’s everywhere. Bridges, for example, can wobble dangerously if wind or footsteps match their natural frequency. That’s why engineers design them to avoid resonance disasters. Even musical instruments rely on resonance—think of how a guitar string vibrates to produce a clear note. Of course, resonance has its drawbacks. In microwaves, it means you sometimes get uneven heating. In buildings, it can lead to structural problems. But it’s also the reason we can tune radios, play music, and even use medical imaging. So next time you’re waiting for your lunch to finish spinning in the microwave, remember: You’re witnessing a fundamental principle of physics in action."
+        ],
+        "questions": [
+          {
+            "number": 9,
+            "prompt": "Why does the speaker mention reheating leftover lasagna?",
+            "choices": [
+              "To compare microwave ovens with conventional ovens",
+              "To explain how electromagnetic waves are generated",
+              "To illustrate how resonance affects everyday experiences",
+              "To show how to cook food more efficiently"
+            ],
+            "answer": "C",
+            "explanation": [
+              "This is a Purpose question. The speaker shares a personal story about reheating lasagna to illustrate how resonance — specifically, the way microwaves excite water molecules — affects everyday experiences like heating food. Therefore, choice C is correct.",
+              "Choice A is incorrect because the speaker does not compare oven types.",
+              "Choice B is not supported, as the generation of electromagnetic waves is not explained.",
+              "Choice D is incorrect because the focus is not on cooking efficiency."
+            ]
+          },
+          {
+            "number": 10,
+            "prompt": "What does the speaker say is the reason food sometimes heats unevenly in a microwave?",
+            "choices": [
+              "Some parts of the food absorb more energy than others.",
+              "The microwave oven is not cleaned regularly.",
+              "The timer is set incorrectly.",
+              "The oven uses too much energy."
+            ],
+            "answer": "A",
+            "explanation": [
+              "This is a Factual question. The speaker explains that microwaves use electromagnetic waves to excite water molecules, and if the food isn’t spread out evenly or is too thick, some parts absorb more energy than others. This results in uneven heating. Therefore, choice A is correct.",
+              "Choice B is incorrect because cleanliness is not mentioned as a factor.",
+              "Choice C is not supported, as the timer setting is not discussed as a cause.",
+              "Choice D is incorrect because the amount of energy used is not identified as the reason for uneven heating."
+            ]
+          },
+          {
+            "number": 11,
+            "prompt": "What does the speaker imply about resonance in bridges?",
+            "choices": [
+              "Resonance only occurs in old bridges.",
+              "Wind cannot cause resonance in bridges.",
+              "Engineers rarely consider resonance when designing bridges.",
+              "Engineers must design bridges to avoid dangerous vibrations."
+            ],
+            "answer": "D",
+            "explanation": [
+              "This is an Inference question. The speaker mentions that bridges can wobble dangerously if wind or footsteps match their natural frequency, and that engineers design them to avoid resonance disasters. This implies that engineers must actively design bridges to prevent dangerous vibrations caused by resonance. Therefore, choice D is correct.",
+              "Choices A and B are incorrect because the speaker does not limit resonance to old bridges or exclude wind as a cause.",
+              "Choice C is not supported, as the speaker emphasizes the importance of considering resonance."
+            ]
+          },
+          {
+            "number": 12,
+            "prompt": "How does the speaker feel about resonance as a physical phenomenon?",
+            "choices": [
+              "The speaker is frustrated by its drawbacks.",
+              "The speaker sees it as a fascinating and fundamental principle in physics.",
+              "The speaker is indifferent to its effects in daily life.",
+              "The speaker believes it should be avoided whenever possible."
+            ],
+            "answer": "B",
+            "explanation": [
+              "This is an Attitude question. The speaker describes resonance as a fundamental principle of physics, noting its role in microwaves, bridges, musical instruments, and more. The speaker’s tone is engaging and appreciative, encouraging listeners to recognize resonance in everyday life. Therefore, choice B is correct.",
+              "Choice A is incorrect because, while drawbacks are mentioned, the speaker is not frustrated.",
+              "Choice C is not supported, as the speaker is clearly interested in the topic.",
+              "Choice D is incorrect because the speaker discusses both benefits and drawbacks, not avoidance."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
