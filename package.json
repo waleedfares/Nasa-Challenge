@@ -1,32 +1,19 @@
 {
-    "name":  "echoes-in-the-dust",
-    "version":  "1.0.0",
-    "description":  "",
-    "scripts":  {
-                    "dev":  "vite",
-                    "build":  "vite build",
-                    "preview":  "vite preview"
-                },
-    "keywords":  [
-
-                 ],
-    "author":  "",
-    "license":  "ISC",
-    "dependencies":  {
-                         "@react-three/drei":  "^10.7.9",
-                         "@react-three/fiber":  "^9.8.2",
-                         "framer-motion":  "^14.12.0",
-                         "lucide-react":  "^1.72.0",
-                         "react":  "^19.3.1",
-                         "react-dom":  "^19.3.1",
-                         "three":  "^0.187.0"
-                     },
-    "devDependencies":  {
-                            "@vitejs/plugin-react":  "^6.3.0",
-                            "autoprefixer":  "^10.6.2",
-                            "postcss":  "^8.5.32",
-                            "tailwindcss":  "^3.4.19",
-                            "vite":  "^8.3.8"
-                        },
-    "type":  "module"
+  "name": "listening-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
 }
